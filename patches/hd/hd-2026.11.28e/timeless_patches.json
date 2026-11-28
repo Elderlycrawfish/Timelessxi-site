@@ -1,10 +1,10 @@
 {
- "version": "hd-2026.11.28",
+ "version": "hd-2026.11.28e",
  "groups": [
   "HD faces"
  ],
- "blobSize": 122794528,
- "blobSha1": "83e52e9a6542ca57598118864ab90d85d60d7037",
+ "blobSize": 154251808,
+ "blobSha1": "68445fcaa688499cae5b69238c101d9adf794f68",
  "files": [
   {
    "path": "FTABLE.DAT",
@@ -912,769 +912,769 @@
    "path": "ROM/450/39.DAT",
    "kind": "new",
    "group": "HD faces",
-   "length": 1065200,
-   "newSha1": "8b915b2d2bc170db0ba4bba353c7389b558d35d0",
+   "length": 4210928,
+   "newSha1": "fa14c71bb05db79b6df0a1edfdc2eed0120f94b5",
    "data": 224
   },
   {
    "path": "ROM/450/40.DAT",
    "kind": "new",
    "group": "HD faces",
-   "length": 1065200,
-   "newSha1": "05364f2ce4961af80b381e4ad69fb527b5d127f5",
-   "data": 1065424
+   "length": 4210928,
+   "newSha1": "30b4ad862fff2834d786c56d04e0e00d8f018b13",
+   "data": 4211152
   },
   {
    "path": "ROM/450/41.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1072640,
-   "newSha1": "af3c0d36a526e5c69da877779072dec1a333e805",
-   "data": 2130624
+   "newSha1": "30d4dd1089f56dfabfebc6fa671bb3e6f87645c0",
+   "data": 8422080
   },
   {
    "path": "ROM/450/42.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1072512,
-   "newSha1": "6465354557eee8583200d6ef9d5ef205d0860cac",
-   "data": 3203264
+   "newSha1": "edf2bda30399dee439db2e02d910d7672aa3824d",
+   "data": 9494720
   },
   {
    "path": "ROM/450/43.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1064096,
-   "newSha1": "ed62a9c6bd58d70c9b85a0f3b51ff45ab8217fd0",
-   "data": 4275776
+   "newSha1": "efa8385d172e0cfd190e0b53434e37e521baaac3",
+   "data": 10567232
   },
   {
    "path": "ROM/450/44.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1064160,
-   "newSha1": "ac879c64764d612d0780919f07fc0c842cf2ae89",
-   "data": 5339872
+   "newSha1": "848ae67875d286b74f7d786ae774b646741466bd",
+   "data": 11631328
   },
   {
    "path": "ROM/450/45.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1068832,
-   "newSha1": "9691183aac418d3fe9ef8d4e440ccdfa5c12e05c",
-   "data": 6404032
+   "newSha1": "767846af8d908def0a0a2f15dff2577004b3fafd",
+   "data": 12695488
   },
   {
    "path": "ROM/450/46.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1068832,
-   "newSha1": "dd4e2f671337caf430620f176192ad1faf98ecb5",
-   "data": 7472864
+   "newSha1": "35e01e687b74df79cabef5a902a91c4581d91e36",
+   "data": 13764320
   },
   {
    "path": "ROM/450/47.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1062192,
-   "newSha1": "23a3856a8e3679b75889299510a6cb9006898a0b",
-   "data": 8541696
+   "newSha1": "fbdc66fa42cbf94c3380545e479b4e0dadaba382",
+   "data": 14833152
   },
   {
    "path": "ROM/450/48.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1062192,
-   "newSha1": "32627b5ceeb0e06ab672503ce222e8d9e67cb311",
-   "data": 9603888
+   "newSha1": "83ce0a113309049885475fa7f1558fbab06a26e2",
+   "data": 15895344
   },
   {
    "path": "ROM/450/49.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1063744,
-   "newSha1": "6251b343603dcd7ff503bc5a21a00aa6767066c8",
-   "data": 10666080
+   "newSha1": "bb25ac83a98971cb567abce33e1c420da350eccd",
+   "data": 16957536
   },
   {
    "path": "ROM/450/50.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1063744,
-   "newSha1": "e23e6a84ff84a89667635fceeda5c9e3acc7bcad",
-   "data": 11729824
+   "newSha1": "20e1498a89ee4e362e29731d801ad3b80fb52978",
+   "data": 18021280
   },
   {
    "path": "ROM/450/51.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1063200,
-   "newSha1": "a55c193214b9333a9ba22665d1b9ee3f92a9d056",
-   "data": 12793568
+   "newSha1": "f07ecf7ac7c478be378e714ab7e80e631416dec9",
+   "data": 19085024
   },
   {
    "path": "ROM/450/52.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1063200,
-   "newSha1": "d1a556b9738f185e8c775b4665a5b3fd6320a4bf",
-   "data": 13856768
+   "newSha1": "1e242b15a6d7379cff8f8659aa95440e38fe16d6",
+   "data": 20148224
   },
   {
    "path": "ROM/450/53.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1064176,
-   "newSha1": "f1162d472e3abe8091a40fe41d337a95ba69b540",
-   "data": 14919968
+   "newSha1": "dc17e142fcf227bb238a8b2a238d065b846972f4",
+   "data": 21211424
   },
   {
    "path": "ROM/450/54.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1064176,
-   "newSha1": "a1e43ac09d8fc2faea743b98de5f18d73ac1fe18",
-   "data": 15984144
+   "newSha1": "91f9ffda2c496bc91db9d5818caf24f116cd77cc",
+   "data": 22275600
   },
   {
    "path": "ROM/450/55.DAT",
    "kind": "new",
    "group": "HD faces",
-   "length": 1065728,
-   "newSha1": "9f8b8e259cfb9f7120817c7ef3c2df8e6eb5b4c4",
-   "data": 17048320
+   "length": 4211456,
+   "newSha1": "0b0f3034db0effa53183a1360ea08f542623611f",
+   "data": 23339776
   },
   {
    "path": "ROM/450/56.DAT",
    "kind": "new",
    "group": "HD faces",
-   "length": 1065728,
-   "newSha1": "22b3e5c24c6cb4bd2fbb037fa04935bcdf027658",
-   "data": 18114048
+   "length": 4211456,
+   "newSha1": "8d9467c5c88868e9c243c160d2c68f201d2cbc86",
+   "data": 27551232
   },
   {
    "path": "ROM/450/57.DAT",
    "kind": "new",
    "group": "HD faces",
-   "length": 1074928,
-   "newSha1": "89553b48c2de76f0fc0f0c4ad7589380004c9151",
-   "data": 19179776
+   "length": 4220656,
+   "newSha1": "0ba6725c5cf811c7f3ece07538a2baa48e727e22",
+   "data": 31762688
   },
   {
    "path": "ROM/450/58.DAT",
    "kind": "new",
    "group": "HD faces",
-   "length": 1074928,
-   "newSha1": "dcc1ee9236cbbe40ee23084f27b511dfcebdd375",
-   "data": 20254704
+   "length": 4220656,
+   "newSha1": "0b648afe15cfb0ba5ea8f5881e6652f2feede0b8",
+   "data": 35983344
   },
   {
    "path": "ROM/450/59.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073584,
-   "newSha1": "87ef85b4dc6de65d4d0fdc3c864d67526757b02d",
-   "data": 21329632
+   "newSha1": "efba63d410c9a132a82486256d7c184f9012583a",
+   "data": 40204000
   },
   {
    "path": "ROM/450/60.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073584,
-   "newSha1": "23a77cda01a9fd26107ea92e34935c01ae19da80",
-   "data": 22403216
+   "newSha1": "72fd5518b81f34591c563c3c22d2694d584e035c",
+   "data": 41277584
   },
   {
    "path": "ROM/450/61.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1072784,
-   "newSha1": "170228d44612bcc5cc81e778de88516bfbc90cb4",
-   "data": 23476800
+   "newSha1": "6f3f031d80cdecaaa83f657c49ad77d44bcbb854",
+   "data": 42351168
   },
   {
    "path": "ROM/450/62.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1072848,
-   "newSha1": "9c85b4fdf6946988f1240241fe0da117935e4e89",
-   "data": 24549584
+   "newSha1": "ce0a71777fd6c5b55244b44430ffe25e4e0f5425",
+   "data": 43423952
   },
   {
    "path": "ROM/450/63.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1071488,
-   "newSha1": "f896df4aaf6254f9d2a5d8dc589f5b56eb930c59",
-   "data": 25622432
+   "newSha1": "39e1680d50d12c3d06bbbb2d54a5c06e3adf3ee2",
+   "data": 44496800
   },
   {
    "path": "ROM/450/64.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1071488,
-   "newSha1": "f20d5077e072fb65a077ae1894cb969b0275b862",
-   "data": 26693920
+   "newSha1": "50a7a3b9c665579a4fa64c9c886722f3b196b46a",
+   "data": 45568288
   },
   {
    "path": "ROM/450/65.DAT",
    "kind": "new",
    "group": "HD faces",
-   "length": 1070608,
-   "newSha1": "128fe4500abbb93b61c01c9d981969c5b47063c0",
-   "data": 27765408
+   "length": 4216336,
+   "newSha1": "bcb3233500407c204da18b299441d6e9f3ec95b4",
+   "data": 46639776
   },
   {
    "path": "ROM/450/66.DAT",
    "kind": "new",
    "group": "HD faces",
-   "length": 1070608,
-   "newSha1": "cb543e71613d53890744d99b71caac5e177c115b",
-   "data": 28836016
+   "length": 4216336,
+   "newSha1": "465594facc36f038c1fa800476ff09100aadc16a",
+   "data": 50856112
   },
   {
    "path": "ROM/450/67.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1062368,
-   "newSha1": "0786e0a58077fc15459c62a5afea6adc2f4e182d",
-   "data": 29906624
+   "newSha1": "9f860bb7d44ce15935f291bad6276411da9cf94d",
+   "data": 55072448
   },
   {
    "path": "ROM/450/68.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1062368,
-   "newSha1": "fdd32d8737efbe41165d3853ef96aec53bb4a080",
-   "data": 30968992
+   "newSha1": "0ce4f671560ebf3f53f11a54c0af3573782bf616",
+   "data": 56134816
   },
   {
    "path": "ROM/450/69.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1065488,
-   "newSha1": "33477e1eec6ce818e54668c919112249bfeced56",
-   "data": 32031360
+   "newSha1": "8bbf1c54b870359e49b06c194fd9cf7104f6978f",
+   "data": 57197184
   },
   {
    "path": "ROM/450/70.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1065488,
-   "newSha1": "d373dc338fa1b7853f71e73c6a9dcbfcd9a1f5e7",
-   "data": 33096848
+   "newSha1": "f4f4331a0d83b997d3b5d3c5860999f82c20132f",
+   "data": 58262672
   },
   {
    "path": "ROM/450/71.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1065536,
-   "newSha1": "7f1cf0ced10c51f3ac77a933b22b048d8afcd713",
-   "data": 34162336
+   "newSha1": "51766b75a8c0c1676e815563cde52f4efbad4a43",
+   "data": 59328160
   },
   {
    "path": "ROM/450/72.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1065472,
-   "newSha1": "dc15ab4a0ec20a0fcb08450b84359bff1529a7ad",
-   "data": 35227872
+   "newSha1": "5454232999a3e146a040a9ab9cd981288fdf5fd5",
+   "data": 60393696
   },
   {
    "path": "ROM/450/73.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1065424,
-   "newSha1": "6ab665cdb50bbc13a387ba4dde0e06680c53e9b1",
-   "data": 36293344
+   "newSha1": "156f6c520a72d6d1e941700c8d63ac7346e6ebe1",
+   "data": 61459168
   },
   {
    "path": "ROM/450/74.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1065424,
-   "newSha1": "43c359d124ef98b4c45acc7b3a7fa0627ba5e2c3",
-   "data": 37358768
+   "newSha1": "983ef419a03db22cd57fd586a6906cb3bfcf9701",
+   "data": 62524592
   },
   {
    "path": "ROM/450/75.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1064560,
-   "newSha1": "d57d277486a8444692f807ed0dcf0474cf1575ff",
-   "data": 38424192
+   "newSha1": "83ed848b21af2e234cd5d32d8534479d33a69b88",
+   "data": 63590016
   },
   {
    "path": "ROM/450/76.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1064560,
-   "newSha1": "2ae64e9c27d568a72a4a712074f8e2224953050c",
-   "data": 39488752
+   "newSha1": "7f67f9807cb4cec440c510e110dec44ef09a3f73",
+   "data": 64654576
   },
   {
    "path": "ROM/450/77.DAT",
    "kind": "new",
    "group": "HD faces",
-   "length": 1064560,
-   "newSha1": "ea1a8f99c04bd2892ed8e06ab5b10aaefbd93313",
-   "data": 40553312
+   "length": 4210288,
+   "newSha1": "17e6695ded16998ca5bc18cf24544c046013b8d8",
+   "data": 65719136
   },
   {
    "path": "ROM/450/78.DAT",
    "kind": "new",
    "group": "HD faces",
-   "length": 1064560,
-   "newSha1": "e3c781d9e985d1513afe9992dcf785eaf09c87e8",
-   "data": 41617872
+   "length": 4210288,
+   "newSha1": "7ce1bc2fbc391a903fae8c3f1619c0376873ae84",
+   "data": 69929424
   },
   {
    "path": "ROM/450/79.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1064976,
-   "newSha1": "6d0b0bf299fa813e2d6dad00b6663201a4e63b5e",
-   "data": 42682432
+   "newSha1": "5b92b9a52d7bc7c2711daf513f7156a89bb0de80",
+   "data": 74139712
   },
   {
    "path": "ROM/450/80.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1064976,
-   "newSha1": "fa9fcf3fb00b8412f2ca01beb6699691925b6a4f",
-   "data": 43747408
+   "newSha1": "978997c531639e2a325da44a2d48afa273b10d9b",
+   "data": 75204688
   },
   {
    "path": "ROM/450/81.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1064240,
-   "newSha1": "07bb3905b2d558c6d5cc9434189867fd2bd76357",
-   "data": 44812384
+   "newSha1": "4a2298eb2d4551201477f4181d3960401a85a1dd",
+   "data": 76269664
   },
   {
    "path": "ROM/450/82.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1064240,
-   "newSha1": "f7d3d001d272acb979d414f50b6592b9d81400f9",
-   "data": 45876624
+   "newSha1": "9a73b344dea3c5a8395aa19b0814f2913205ea0d",
+   "data": 77333904
   },
   {
    "path": "ROM/450/83.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1068448,
-   "newSha1": "0bb020f2542b99d54521405c5c34f2d4314f0793",
-   "data": 46940864
+   "newSha1": "3a40b3248c2c347105eebf97eee0df200dc083b9",
+   "data": 78398144
   },
   {
    "path": "ROM/450/84.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1068448,
-   "newSha1": "42ff0526b117882d4c1a3c1f4d2b46e1b8e1e26c",
-   "data": 48009312
+   "newSha1": "36337338759b5e8cbc204057a4bd5f4d3e8fa9a8",
+   "data": 79466592
   },
   {
    "path": "ROM/450/85.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1065168,
-   "newSha1": "a77d2c139b09db18d609cc5218a7b1b6ab0ce8b6",
-   "data": 49077760
+   "newSha1": "9106473843b2fe26cd3bf3d990b904ef2eb76cc3",
+   "data": 80535040
   },
   {
    "path": "ROM/450/86.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1065168,
-   "newSha1": "9ca1805402f66b57b40d15604a147e013eafa1e7",
-   "data": 50142928
+   "newSha1": "66fdd38084e5eb4c335a5d0e2318d778b3c0f09f",
+   "data": 81600208
   },
   {
    "path": "ROM/450/87.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1076080,
-   "newSha1": "aefd402191526c7c68af4a584cae6574622abc7c",
-   "data": 51208096
+   "newSha1": "63757c895f9ed9c957c1ebc3c194cbdc110942d4",
+   "data": 82665376
   },
   {
    "path": "ROM/450/88.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1075888,
-   "newSha1": "cb46426ecf0e87233826f182207d519a5fd86304",
-   "data": 52284176
+   "newSha1": "46e598afe0031209df00b328ce8809ecb23e0930",
+   "data": 83741456
   },
   {
    "path": "ROM/450/89.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1065312,
-   "newSha1": "8e75daa7e4b6407d38c5e7333466733e2fc48a9b",
-   "data": 53360064
+   "newSha1": "675d8a63a4032955d3ad7e3f4181521e894ea201",
+   "data": 84817344
   },
   {
    "path": "ROM/450/90.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1065312,
-   "newSha1": "62b5dbdb9fc61125440fd11a4ae9e13f7386fb42",
-   "data": 54425376
+   "newSha1": "423c47876c2c73f0bf4a7920d04dbd8efa5eef6d",
+   "data": 85882656
   },
   {
    "path": "ROM/450/91.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1077232,
-   "newSha1": "2c4ca89e8cc53cb4b250c030553f975e5f76e91d",
-   "data": 55490688
+   "newSha1": "36dd22909e7f7f393fbe12fe2c42c23ffdd7673c",
+   "data": 86947968
   },
   {
    "path": "ROM/450/92.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1076960,
-   "newSha1": "f882bd7e3d5b607be5a18efaed60d93e79e4bc9d",
-   "data": 56567920
+   "newSha1": "3b4fa4df237b3911817e3c1fb1d2408c8201ed91",
+   "data": 88025200
   },
   {
    "path": "ROM/450/93.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1064496,
-   "newSha1": "6c4510db68a3ca678e548b0a08d58759fc750390",
-   "data": 57644880
+   "newSha1": "a066bc1380a778acfb3d90607432a921f4d5e821",
+   "data": 89102160
   },
   {
    "path": "ROM/450/94.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1064368,
-   "newSha1": "5dec785a2e3610317b0fb547eee7ea44d533208c",
-   "data": 58709376
+   "newSha1": "9035fe370473fc466454c4d91933a6805ea7a445",
+   "data": 90166656
   },
   {
    "path": "ROM/450/95.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1064592,
-   "newSha1": "4b275d4024202e873694dd841d8b8596852e35ca",
-   "data": 59773744
+   "newSha1": "7f504b536e58c26345aa7d7b85943fa2144aaf18",
+   "data": 91231024
   },
   {
    "path": "ROM/450/96.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1064592,
-   "newSha1": "349618328828cce20369559b39c1e0d4c5596a50",
-   "data": 60838336
+   "newSha1": "c81677e20de8e43797f6f55bbbb01aff7dd337e9",
+   "data": 92295616
   },
   {
    "path": "ROM/450/97.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1065360,
-   "newSha1": "ac13374a5cc0081b92b10e14023baba32707b58a",
-   "data": 61902928
+   "newSha1": "42f37ec6b13ca0f2bc9840f7e3ab6686384c69b5",
+   "data": 93360208
   },
   {
    "path": "ROM/450/98.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1065168,
-   "newSha1": "ee636f774e8b95ef7d319a339e9e8a6e16f785e2",
-   "data": 62968288
+   "newSha1": "8bf3d166f5d4021e793bf8a529e7cb217bea185c",
+   "data": 94425568
   },
   {
    "path": "ROM/450/99.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1063808,
-   "newSha1": "8f5262025c18d61da1d73785a6dbecd1cb8d25d4",
-   "data": 64033456
+   "newSha1": "7008937c5948d08887d4c19a4760faff1f1bf619",
+   "data": 95490736
   },
   {
    "path": "ROM/450/100.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1063808,
-   "newSha1": "f18f3257e99987adc58073fafae26e0e9e4c2b9b",
-   "data": 65097264
+   "newSha1": "b0c4a5c8446698c7f3a409bb4f3930e45f6e6a10",
+   "data": 96554544
   },
   {
    "path": "ROM/450/101.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073952,
-   "newSha1": "0133ffc871612c462cf8d629a42d784c442e20a3",
-   "data": 66161072
+   "newSha1": "8f876d38b94fc3eee3cce60fa78aeb90f19aee5a",
+   "data": 97618352
   },
   {
    "path": "ROM/450/102.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1074016,
-   "newSha1": "f998fcc0d1e2387b13858ad8310ea74389bbdfeb",
-   "data": 67235024
+   "newSha1": "48cf95396f231ba98e406fc36c0ec7d1a901d5c7",
+   "data": 98692304
   },
   {
    "path": "ROM/450/103.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1072400,
-   "newSha1": "306769eeee6567ec9f98341b2635c69b343ffce5",
-   "data": 68309040
+   "newSha1": "cd9103d9643cfee7022680418b2fd3d106311091",
+   "data": 99766320
   },
   {
    "path": "ROM/450/104.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1072400,
-   "newSha1": "d94559740633d70ef4211193f65d49d0dcbd7b15",
-   "data": 69381440
+   "newSha1": "254eff3f2ea974a533c9ce32048fbd31a9e07149",
+   "data": 100838720
   },
   {
    "path": "ROM/450/105.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073808,
-   "newSha1": "b149683386211ed5cadee48f48e3c619d41ef16c",
-   "data": 70453840
+   "newSha1": "bccdea30688ad3778652faceff403b32dff425aa",
+   "data": 101911120
   },
   {
    "path": "ROM/450/106.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073808,
-   "newSha1": "1828b3d7fa3e7e5fa4b1980a75d5ad5866116208",
-   "data": 71527648
+   "newSha1": "38b01611f109b8642011b2a1b2e1ded94ac55846",
+   "data": 102984928
   },
   {
    "path": "ROM/450/107.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1072928,
-   "newSha1": "ec2ba849374341a42557f87940daeb4c4f628143",
-   "data": 72601456
+   "newSha1": "d6eaf3e0138d357549c356b55049522e094f306b",
+   "data": 104058736
   },
   {
    "path": "ROM/450/108.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1072928,
-   "newSha1": "855ba087431c23e890399b95d09a677b134289d2",
-   "data": 73674384
+   "newSha1": "7b5378da96b33fee345a6d6fc77dc864cf00ddc4",
+   "data": 105131664
   },
   {
    "path": "ROM/450/109.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073936,
-   "newSha1": "a7b28b3dbf91474cfb9c0858296fa20b26c2c5ee",
-   "data": 74747312
+   "newSha1": "2fc3ea0fb605cda8f6b70692215fbb807b5819ba",
+   "data": 106204592
   },
   {
    "path": "ROM/450/110.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073936,
-   "newSha1": "3494e9dd0fcf74308afcb9ecd9bc25f6c1d7327a",
-   "data": 75821248
+   "newSha1": "d1dac86aa711e2ffee006456716a642e07324437",
+   "data": 107278528
   },
   {
    "path": "ROM/450/111.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1071808,
-   "newSha1": "898dab250046d8e01a8ebec32e7802faf9e4a704",
-   "data": 76895184
+   "newSha1": "0ca4ef13a8bb6fdd27a7b6a7659b22abfb6d3a96",
+   "data": 108352464
   },
   {
    "path": "ROM/450/112.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1071808,
-   "newSha1": "297f90ec42210181ad1e436effff822651135063",
-   "data": 77966992
+   "newSha1": "b407264e11ea61abc75457dab3473e7dfaf2c443",
+   "data": 109424272
   },
   {
    "path": "ROM/450/113.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1074480,
-   "newSha1": "e4f818d2d470757f35db104114e5f73450829771",
-   "data": 79038800
+   "newSha1": "3cc3fabac03bc94b6b3830d8804c1a7243468500",
+   "data": 110496080
   },
   {
    "path": "ROM/450/114.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1074480,
-   "newSha1": "1da4832b598c448e768d3ca9af0fe8515f7795d2",
-   "data": 80113280
+   "newSha1": "191588b8183897a6053193bc1193c0637e86130e",
+   "data": 111570560
   },
   {
    "path": "ROM/450/115.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1072272,
-   "newSha1": "fde40192dc46e8c9a764f4ec6862b296456b5eb0",
-   "data": 81187760
+   "newSha1": "8da1e5ba398e5ed9670c8c2dc50d4a9e3b616b0d",
+   "data": 112645040
   },
   {
    "path": "ROM/450/116.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1072272,
-   "newSha1": "6ba39450e4c05fe24aa1a8c5e9fd143976b3e951",
-   "data": 82260032
+   "newSha1": "9fe59df55aec8ea1b81a9f3931c8f0773d7022b4",
+   "data": 113717312
   },
   {
    "path": "ROM/450/117.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073680,
-   "newSha1": "eed500eebe920d8edf84e2bfab495d58c9d7235a",
-   "data": 83332304
+   "newSha1": "ffdd1822aee2b39a13d7402c9b3d87c9ed48663c",
+   "data": 114789584
   },
   {
    "path": "ROM/450/118.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073680,
-   "newSha1": "f86c5c68f8e5ed606b15df80f7299aa8e8c7f3f6",
-   "data": 84405984
+   "newSha1": "8b3eeb4b9783ca84eae9aa92644a96fd97bed828",
+   "data": 115863264
   },
   {
    "path": "ROM/450/119.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073600,
-   "newSha1": "7fc7ddb3359163729f87f162e123e3b4a89e0d78",
-   "data": 85479664
+   "newSha1": "8b78c7e6ae48cbbb5367d35ee56c324ceff3784d",
+   "data": 116936944
   },
   {
    "path": "ROM/450/120.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073600,
-   "newSha1": "dbdff490162af27ae15274a6781dcaca7e5ce94e",
-   "data": 86553264
+   "newSha1": "8425067a4809d4b62b922b101eaf86563613130c",
+   "data": 118010544
   },
   {
    "path": "ROM/450/121.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1074144,
-   "newSha1": "2645aca90cadf62fe30daa1d8de37be463373ddb",
-   "data": 87626864
+   "newSha1": "9795f5c31b6ffabb30a824659736538ca5e73a1e",
+   "data": 119084144
   },
   {
    "path": "ROM/450/122.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1074144,
-   "newSha1": "e967271526ae1bf7890e1f058620ca4001d17a1d",
-   "data": 88701008
+   "newSha1": "616f31f724fc026dcf6ffa0312125de1f644d2a4",
+   "data": 120158288
   },
   {
    "path": "ROM/450/123.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073664,
-   "newSha1": "5ae7cf7800ab2f6962c14189ba031587a3ea7aeb",
-   "data": 89775152
+   "newSha1": "5c68d55bebea60f852d0e4a976af497e34e088ab",
+   "data": 121232432
   },
   {
    "path": "ROM/450/124.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073664,
-   "newSha1": "754cbef1de670e640da64a8716006f906a6c6782",
-   "data": 90848816
+   "newSha1": "947e7ce7c6f596073d002dbe38fff110291afff8",
+   "data": 122306096
   },
   {
    "path": "ROM/450/125.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1071984,
-   "newSha1": "73f94dc0b80cc3de5b9dedcfd5e07840ff1ceaf9",
-   "data": 91922480
+   "newSha1": "c8b37225b9988dc1cd0472b14d6e380b0b0928c9",
+   "data": 123379760
   },
   {
    "path": "ROM/450/126.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1071984,
-   "newSha1": "698e6a157606217400feadaaa9b6245ce11cd3e5",
-   "data": 92994464
+   "newSha1": "02c43509ddb36e78e0d693eed9b7ac40538b2441",
+   "data": 124451744
   },
   {
    "path": "ROM/450/127.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1074144,
-   "newSha1": "4aeab499eadb5edfe62b23c1739575d340c37dc6",
-   "data": 94066448
+   "newSha1": "8178199006370b66a66a3bca24aa4755bc5906e6",
+   "data": 125523728
   },
   {
    "path": "ROM/451/0.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1074144,
-   "newSha1": "ac3454bb43e4a79b916e03db53190825c8a43094",
-   "data": 95140592
+   "newSha1": "1c212eccb7da06b379caba1bbbd5e7fa9695cfc0",
+   "data": 126597872
   },
   {
    "path": "ROM/451/1.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1074224,
-   "newSha1": "f128127af777741e7bcc54d454654270ba35299e",
-   "data": 96214736
+   "newSha1": "413c332db25203025fa1c53cfeff03036ba8e58b",
+   "data": 127672016
   },
   {
    "path": "ROM/451/2.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1074224,
-   "newSha1": "f60d5351b8e88504d7db11cc81538b267218d1ea",
-   "data": 97288960
+   "newSha1": "c1b7e989012665e0b9ba72cbb42cc44503846d06",
+   "data": 128746240
   },
   {
    "path": "ROM/451/3.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073680,
-   "newSha1": "3c3b9e1929875ac9fe3fa2babcb205c49d02942f",
-   "data": 98363184
+   "newSha1": "bd7efe9cb6119855af43c1636e2f8284a2b6ad94",
+   "data": 129820464
   },
   {
    "path": "ROM/451/4.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1073760,
-   "newSha1": "0d7f83ef7cf63ba16810b23d3de79c01382e6125",
-   "data": 99436864
+   "newSha1": "2d60116f61e0f6a9be1d39a65a421f9f9216d949",
+   "data": 130894144
   },
   {
    "path": "ROM/451/5.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1071552,
-   "newSha1": "1233ba9995afa8c999dd822a4e0991c062a1127c",
-   "data": 100510624
+   "newSha1": "dafa6dcdd3e4ba07c0c00cec1eb7e8b9c22bd4b4",
+   "data": 131967904
   },
   {
    "path": "ROM/451/6.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1071552,
-   "newSha1": "b7fb4ff1cda106b5f64c0ab600a7fdee883a6a34",
-   "data": 101582176
+   "newSha1": "35735ce6aa7d2eee137a7eca049172fd6c6aa636",
+   "data": 133039456
   },
   {
    "path": "ROM/451/7.DAT",
@@ -1682,127 +1682,127 @@
    "group": "HD faces",
    "length": 4208080,
    "newSha1": "ce0db7184af653ab163abf91fa477d0777baa19d",
-   "data": 102653728
+   "data": 134111008
   },
   {
    "path": "ROM/451/8.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1062352,
-   "newSha1": "48eb10ea41d3711cadd135a78f085a9189ac3543",
-   "data": 106861808
+   "newSha1": "21e1e0c980f4c423f658da3c6d2ca5af625f55cf",
+   "data": 138319088
   },
   {
    "path": "ROM/451/9.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1062016,
-   "newSha1": "dd9e7a6c67ddf29c82622d9c52c09b4bbd495b65",
-   "data": 107924160
+   "newSha1": "6473512fae07773023c0b77bf1260d0ddaadd26f",
+   "data": 139381440
   },
   {
    "path": "ROM/451/10.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1062016,
-   "newSha1": "96b27a09f031f03adc12e9260e783bd6b0243c9d",
-   "data": 108986176
+   "newSha1": "8aa6c0821908e51f7aaaff54595427041d7457bd",
+   "data": 140443456
   },
   {
    "path": "ROM/451/11.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1061840,
-   "newSha1": "e181e4dcd412b4a4818dea66f06e51068e8260e6",
-   "data": 110048192
+   "newSha1": "642f584c8e5aa51484a20721856bfd6323a384ea",
+   "data": 141505472
   },
   {
    "path": "ROM/451/12.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1061840,
-   "newSha1": "279abefefb272d3813089c68cef2653a63ea98f0",
-   "data": 111110032
+   "newSha1": "3047503e2d513991dcd991147848503d84e96b22",
+   "data": 142567312
   },
   {
    "path": "ROM/451/13.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1061184,
-   "newSha1": "bbf5948542cdb258a7aa20647c7cba66b81f191a",
-   "data": 112171872
+   "newSha1": "13b7a6dc611f309858d0e7e468a671c2bb05f9d2",
+   "data": 143629152
   },
   {
    "path": "ROM/451/14.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1061184,
-   "newSha1": "d0082c226c410a378ea5746e9cc2741d2c7a7558",
-   "data": 113233056
+   "newSha1": "91fb01e8797162547a3b9d08723fba21ccc47720",
+   "data": 144690336
   },
   {
    "path": "ROM/451/15.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1063072,
-   "newSha1": "b20d1cdad1c6df3cdbd1dee5d3db93311dfa6791",
-   "data": 114294240
+   "newSha1": "70425a62560219f3bf74f37818625d45fa568aaf",
+   "data": 145751520
   },
   {
    "path": "ROM/451/16.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1063072,
-   "newSha1": "11ef5e691016af8d65636ec692bfe972762058db",
-   "data": 115357312
+   "newSha1": "de4b95b01ea025b8cb58526fada2bc4dc0850798",
+   "data": 146814592
   },
   {
    "path": "ROM/451/17.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1063424,
-   "newSha1": "d038b4ea0f4dba9e11d324e4edf79c7a62ae1fae",
-   "data": 116420384
+   "newSha1": "058a8113673af7dcc36eca43b370e09b54c1e6ee",
+   "data": 147877664
   },
   {
    "path": "ROM/451/18.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1063424,
-   "newSha1": "5cba10cbfcdc5582de60a9ecc3c9344fca5eac5e",
-   "data": 117483808
+   "newSha1": "831155de3757eb60148f1659344c61fb98a262a9",
+   "data": 148941088
   },
   {
    "path": "ROM/451/19.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1061984,
-   "newSha1": "4257b7016037c730db459c512f098dcb6ac24bab",
-   "data": 118547232
+   "newSha1": "45609fe7f677b35e1cc7f0929e4738e5506399f2",
+   "data": 150004512
   },
   {
    "path": "ROM/451/20.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1061984,
-   "newSha1": "4e1ae187d726100148eec2e93c4e2f387c745c1e",
-   "data": 119609216
+   "newSha1": "8839d1ca18099996042f3059be9195540f88f340",
+   "data": 151066496
   },
   {
    "path": "ROM/451/21.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1061664,
-   "newSha1": "13eb6c6519d357b37bd29a6c1a6589eedcf6abee",
-   "data": 120671200
+   "newSha1": "b81153c10b0e18cce14a6e078713e2c53394ff7c",
+   "data": 152128480
   },
   {
    "path": "ROM/451/22.DAT",
    "kind": "new",
    "group": "HD faces",
    "length": 1061664,
-   "newSha1": "efb2ac29246d5648fbda5c2635e57dff235d6b77",
-   "data": 121732864
+   "newSha1": "6d69c0b1e30ff5439d4fe0187a2216467586e751",
+   "data": 153190144
   }
  ]
 }

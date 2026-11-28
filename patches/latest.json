@@ -1,15 +1,15 @@
 {
- "version": "2026.11.28",
- "published": "2026-11-28T06:19:11Z",
- "notes": "Faces: neck, crown and forehead lines fixed, eyelids clear of hair colour, light hair in HD strands, Mithra ears and strip, two-tone by height, hair that didn't recolour",
+ "version": "2026.11.28e",
+ "published": "2026-11-28T19:13:34Z",
+ "notes": "Faces: two-tone fixes, ponytails and Hume F 6 lock ends in the second colour, Elvaan M 8 beard, brows main colour, Mithra ears clean (needs build 16)",
  "json": {
-  "url": "https://timelessxi.gg/patches/2026.11.28/timeless_patches.json",
-  "sha1": "89fd0437e9988e3edf9b37f02c3799a75bd2040e",
-  "size": 817113
+  "url": "https://timelessxi.gg/patches/2026.11.28e/timeless_patches.json",
+  "sha1": "fbc8d9ed403d40ec2f5c20f14cfe0c43713fa8ef",
+  "size": 817114
  },
  "bin": {
-  "url": "https://timelessxi.gg/patches/2026.11.28/timeless_patches.bin",
-  "sha1": "a0e6b7e95d1043a456776705dd442b451fd49e4e",
+  "url": "https://timelessxi.gg/patches/2026.11.28e/timeless_patches.bin",
+  "sha1": "1257b88e985d365ad788a750e501fbed8a41f30e",
   "size": 27829130
  },
  "launcher": {
@@ -19,16 +19,16 @@
   "size": 19070162
  },
  "hd": {
-  "version": "hd-2026.11.28",
+  "version": "hd-2026.11.28e",
   "json": {
-   "url": "https://timelessxi.gg/patches/hd/hd-2026.11.28/timeless_patches.json",
-   "sha1": "ee03d7609edeb94a51c677cbaed84814f2ecd87b",
-   "size": 44549
+   "url": "https://timelessxi.gg/patches/hd/hd-2026.11.28e/timeless_patches.json",
+   "sha1": "d93beaa1e3e9d1d96fb3cf58d785e9ef88d0c34e",
+   "size": 44585
   },
   "bin": {
-   "url": "https://timelessxi.gg/patches/hd/hd-2026.11.28/timeless_hd.bin.gz",
-   "sha1": "a3a6964d83fffa52363df8ac6e7843621186fca6",
-   "size": 35784930
+   "url": "https://timelessxi.gg/patches/hd/hd-2026.11.28e/timeless_hd.bin.gz",
+   "sha1": "f6802ad0823a06a08f967974ba77aa1b5a57ec99",
+   "size": 36471998
   }
  },
  "setup": {
