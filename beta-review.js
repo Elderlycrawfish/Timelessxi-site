@@ -85,7 +85,7 @@ function detailHtml(a){
   bits.push(fl.in_server===true?'In the Discord':fl.in_server===false?'<b>Not in the Discord</b>':'Discord membership unknown');
   if(fl.account_days!=null)bits.push((fl.account_days<30?'<b>':'')+'Discord account '+fl.account_days+' days old'+(fl.account_days<30?'</b>':''));
   if(fl.same_ip&&fl.same_ip.length)bits.push('<b>Same network as #'+fl.same_ip.join(', #')+'</b> (could be family or friends)');
-  if(a.status==='accepted')bits.push(a.roleGiven?'Has the Tester role':'<b>No Tester role yet</b>');
+  if(a.status==='accepted')bits.push(a.roleGiven?'Has the Alpha Tester role':'<b>No Alpha Tester role yet</b>');
   h+='<div class="ba-banner '+(a.flagText||(a.status==='accepted'&&!a.roleGiven)?'warn':'good')+'" style="margin:18px 0 0">'+bits.join(' &middot; ')+' &nbsp;<button class="ba-link" type="button" id="rv-refresh">Check again</button></div>';
 
   h+='<div class="rv-ans">';var open=false;
@@ -107,7 +107,7 @@ function detailHtml(a){
   }else h+='<p class="ba-muted" style="font-size:13.5px;margin:12px 0 0">No other votes yet.</p>';
   h+='</div>';
 
-  h+='<div class="ba-card"><h3>Decision</h3><p class="ba-muted" style="font-size:14px;margin:0">Accept gives them the Tester role and welcomes them in the tester channel.'+(a.decidedBy&&a.status!=='pending'?' Set to <b>'+esc(a.status)+'</b> by '+esc(a.decidedBy)+' '+esc(ago(a.decidedAt))+'.':'')+'</p>'+
+  h+='<div class="ba-card"><h3>Decision</h3><p class="ba-muted" style="font-size:14px;margin:0">Accept gives them the Alpha Tester role and welcomes them in the tester channel.'+(a.decidedBy&&a.status!=='pending'?' Set to <b>'+esc(a.status)+'</b> by '+esc(a.decidedBy)+' '+esc(ago(a.decidedAt))+'.':'')+'</p>'+
     '<div class="rv-decide"><button class="btn rv-acc" data-st="accepted" type="button">Accept</button><button class="btn rv-wait" data-st="waitlist" type="button">Waitlist</button><button class="btn rv-dec" data-st="declined" type="button">Decline</button>'+(a.status!=='pending'?'<button class="btn-ghost" data-st="pending" type="button">Back to pending</button>':'')+
     '<label class="ba-check" style="margin:0 0 0 6px"><input type="checkbox" id="rv-dm"'+(a.status==='pending'?' checked':'')+'><span>Send them a DM</span></label></div>'+
     '<div class="rv-msg" id="rv-msg">'+(MSG[a.id]||'')+'</div>';
