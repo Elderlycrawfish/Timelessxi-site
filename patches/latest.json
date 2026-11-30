@@ -1,15 +1,15 @@
 {
- "version": "2026.11.28e",
- "published": "2026-11-28T19:13:34Z",
- "notes": "Faces: two-tone fixes, ponytails and Hume F 6 lock ends in the second colour, Elvaan M 8 beard, brows main colour, Mithra ears clean (needs build 16)",
+ "version": "2026.11.30",
+ "published": "2026-11-30T05:20:09Z",
+ "notes": "Faces: clean, natural hairlines on 38 hairstyles, a soft shadow under bangs, Galka 1 rebuilt, skin tagged for the new soft skin lighting (needs build 18)",
  "json": {
-  "url": "https://timelessxi.gg/patches/2026.11.28e/timeless_patches.json",
-  "sha1": "fbc8d9ed403d40ec2f5c20f14cfe0c43713fa8ef",
-  "size": 817114
+  "url": "https://timelessxi.gg/patches/2026.11.30/timeless_patches.json",
+  "sha1": "9550e276a69baa0224c2f52e752a03896e652b87",
+  "size": 817113
  },
  "bin": {
-  "url": "https://timelessxi.gg/patches/2026.11.28e/timeless_patches.bin",
-  "sha1": "1257b88e985d365ad788a750e501fbed8a41f30e",
+  "url": "https://timelessxi.gg/patches/2026.11.30/timeless_patches.bin",
+  "sha1": "7e6c31b352a14301c4c28d80548adf1d716aaa9b",
   "size": 27829130
  },
  "launcher": {
@@ -19,16 +19,16 @@
   "size": 19070162
  },
  "hd": {
-  "version": "hd-2026.11.28e",
+  "version": "hd-2026.11.30",
   "json": {
-   "url": "https://timelessxi.gg/patches/hd/hd-2026.11.28e/timeless_patches.json",
-   "sha1": "d93beaa1e3e9d1d96fb3cf58d785e9ef88d0c34e",
-   "size": 44585
+   "url": "https://timelessxi.gg/patches/hd/hd-2026.11.30/timeless_patches.json",
+   "sha1": "44059c2ca9892b680eb387802f2087cfb79fd5b0",
+   "size": 44584
   },
   "bin": {
-   "url": "https://timelessxi.gg/patches/hd/hd-2026.11.28e/timeless_hd.bin.gz",
-   "sha1": "f6802ad0823a06a08f967974ba77aa1b5a57ec99",
-   "size": 36471998
+   "url": "https://timelessxi.gg/patches/hd/hd-2026.11.30/timeless_hd.bin.gz",
+   "sha1": "fe420e0c26c7e9ea8e3c8d521677dbb2961d002b",
+   "size": 37292755
   }
  },
  "setup": {
