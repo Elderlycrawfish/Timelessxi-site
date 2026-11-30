@@ -27,9 +27,9 @@
 </header>
 <div class="wt-page"><div class="wt-wall wall-account" aria-hidden="true"></div>
 <section class="phero"><div class="narrow">
-<p class="eyebrow">Your account</p>
+<p class="eyebrow">My Account</p>
 <h1 class="h1" id="ac-title">Log In</h1>
-<p class="lead" id="ac-lead">Create your game account. One log-in for all systems.<br>Log in to manage your account, characters and more.</p>
+<p class="lead" id="ac-lead">Create your game account. One login for everything.<br>Log in to manage your account, characters and more.</p>
 </div></section>
 <section class="sec tight"><div class="wrap">
 <div id="ac-out" class="ac-out" hidden>
@@ -52,7 +52,7 @@
 </form>
 </div>
 <div class="ac-card ac-side">
-<h3 class="h3">One Account, Every System</h3>
+<h3 class="h3">One account, every system</h3>
 <ul class="abl">
 <li><strong>The Game:</strong> the same username and password log you in to the Timeless XI client.</li>
 <li><strong>Your Characters:</strong> gear, jobs, crafts, nation rank and points at a glance.</li>
@@ -62,10 +62,10 @@
 <p class="muted" style="font-size:13.5px">The website is view-only: nothing here moves items, gil or listings. New to Timeless XI? Start with <a href="getting-started.html">First Steps</a>.</p>
 </div>
 </div>
-<div id="ac-down" class="callout" hidden><span class="tx-pulse" aria-hidden="true"></span><div><strong style="color:var(--text)">Accounts Open When the Server Does</strong> <span class="muted">Log in and sign-up connect to the game server, which isn't open yet. Follow the launch in the <a href="https://discord.gg/NUnJErbmh">Discord</a>.</span></div></div>
+<div id="ac-down" class="callout" hidden><span class="tx-pulse" aria-hidden="true"></span><div><strong style="color:var(--text)">Accounts open when the server does</strong> <span class="muted">Log in and sign-up connect to the game server, which isn't open yet. Follow the launch in the <a href="https://discord.gg/NUnJErbmh">Discord</a>.</span></div></div>
 <div id="ac-in" hidden>
 <div class="ax-topbar"><div class="ax-picks" id="ac-chars" role="tablist" aria-label="Characters"></div><button type="button" class="btn-ghost sm" id="ac-logout">Log Out</button></div>
-<div id="ac-none" class="callout" hidden><div><strong style="color:var(--text)">No Characters Yet</strong> <span class="muted">Create one in game and it appears here. See <a href="getting-started.html">First Steps</a>.</span></div></div>
+<div id="ac-none" class="callout" hidden><div><strong style="color:var(--text)">No characters yet</strong> <span class="muted">Create one in game and it appears here. See <a href="getting-started.html">First Steps</a>.</span></div></div>
 <div id="ac-char"></div>
 </div>
 </div></section></div>
@@ -168,7 +168,7 @@ var API="https://api.timelessxi.gg";
   var MAXCH=3, creating=false, CREATE_OPEN=false;   // Create Character on the website (off for now: characters are made in game)
   function showIn(d,pick){ acct('My Account'); chars=d.characters||[]; $('ac-out').hidden=true; $('ac-in').hidden=false;
     document.querySelector('.phero').classList.add('ax-slim');
-    $('ac-title').textContent='Welcome Back, '+d.account.login; $('ac-lead').textContent='Every victory, every level, every hard-won treasure. Your story so far, Champion of Vana’diel.';
+    $('ac-title').textContent='Welcome back, '+d.account.login; $('ac-lead').textContent='Every victory, every level, every hard-won treasure. Your story so far, Champion of Vana’diel.';
     $('ac-none').hidden=!!chars.length||CREATE_OPEN;
     var want=pick||(location.hash.match(/char=([^&]+)/)||[])[1]; if(want){chars.forEach(function(c,i){if(c.name.toLowerCase()===decodeURIComponent(want).toLowerCase())cur=i;});}
     if(cur>=chars.length) cur=0;
@@ -304,7 +304,7 @@ var API="https://api.timelessxi.gg";
         var cur=customFace(N.face,N.race);
         var fl=faceList(N.race), rows=Math.ceil(fl.length/9); $('cr-faces').style.gridTemplateColumns='repeat('+Math.ceil(fl.length/rows)+',minmax(0,1fr))';
         $('cr-faces').innerHTML=fl.map(function(f){ var pic=hasArt(art,'faces',N.race,f[0]);
-          return '<button type="button" class="ax-opt ax-face2'+(f[2]?' ax-tface':'')+'" data-face="'+f[0]+'" aria-pressed="'+(f[0]===N.face)+'" aria-label="Face '+f[1]+(f[2]?', '+f[2]:'')+'"'+(f[2]?' title="'+f[2]+' (Timeless hair colour)"':'')+'>'
+          return '<button type="button" class="ax-opt ax-face2'+(f[2]?' ax-tface':'')+'" data-face="'+f[0]+'" aria-pressed="'+(f[0]===N.face)+'" aria-label="Face '+f[1]+(f[2]?', '+f[2]:'')+'"'+(f[2]?' title="'+f[2]+' (Timeless hair color)"':'')+'>'
             +(art?'<span class="ax-facepic'+(pic?'':' none')+'"'+(pic?' style="background-image:url(data/creator/face_'+N.race+'_'+f[0]+'.webp)"':'')+'></span>':'')+'<b>'+f[1]+'</b></button>'; }).join('');
         $('cr-facelbl').textContent=faceName(N.face,N.race)+(cur?' · '+cur[2]:'');
         v.querySelectorAll('#cr-faces [data-face]').forEach(function(b){b.onclick=function(){N.face=+b.dataset.face; sync();};});
@@ -494,7 +494,7 @@ var API="https://api.timelessxi.gg";
     details(c).then(function(d){ if(chars[cur]!==c||view!=='overview') return; var el=$('ax-rec'); if(!el) return; var r=d.record||{};
       var R=[['enemies_defeated','Enemies Defeated','sword'],['battles_fought','Battles Fought','sword'],['ws_used','Weapon Skills Used','star'],['spells_cast','Spells Cast','info'],
         ['abilities_used','Abilities Used','star'],['items_used','Items Used','chest'],['times_knocked_out','Times Knocked Out','moon'],['joined_parties','Parties Joined','flag'],
-        ['joined_alliances','Alliances Joined','flag'],['mh_entrances','Mog House Visits','leaf'],['npc_interactions','NPCs Spoken To','info'],['distance_travelled','Yalms Travelled','hourglass']];
+        ['joined_alliances','Alliances Joined','flag'],['mh_entrances','Mog House Visits','leaf'],['npc_interactions','NPCs Spoken To','info'],['distance_travelled','Yalms Traveled','hourglass']];
       el.className='ax-rec'; el.innerHTML=Object.keys(r).length?R.map(function(x){return '<div>'+ui(x[2],22)+'<b>'+num(r[x[0]])+'</b><span>'+x[1]+'</span></div>';}).join(''):'<p class="ax-note">No record yet.</p>';
     }).catch(function(e){lost(e); var el=$('ax-rec'); if(el) el.textContent=e.status===404?'Your record appears after the next server update.':e.message;});
   }
