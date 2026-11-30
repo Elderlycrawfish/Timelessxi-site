@@ -31,7 +31,7 @@ var D=null,SEL=null,TAB='pending',SORT='new',QUERY='',BUSY=false,MSG={};
 })();
 
 function signIn(msg){
-  root.innerHTML='<div class="ba-wrap"><div class="ba-card ba-center"><h2>Beta review</h2><p class="ba-muted">'+esc(msg||'For the Timeless XI team. Sign in with the Discord account you use on the server.')+'</p><a class="btn ba-discord" href="'+API+'/api/beta/login?next=review">Sign in with Discord</a></div></div>';
+  root.innerHTML='<div class="ba-wrap"><div class="ba-card ba-center"><h2>Alpha review</h2><p class="ba-muted">'+esc(msg||'For the Timeless XI team. Sign in with the Discord account you use on the server.')+'</p><a class="btn ba-discord" href="'+API+'/api/beta/login?next=review">Sign in with Discord</a></div></div>';
 }
 
 function counts(){
@@ -146,7 +146,7 @@ function wire(sel){
   };
   document.getElementById('rv-csv').onclick=function(){
     call('GET','admin/export.csv',null,true).then(function(r){return r.blob();}).then(function(b){
-      var u=URL.createObjectURL(b),x=document.createElement('a');x.href=u;x.download='beta-applications.csv';document.body.appendChild(x);x.click();x.remove();setTimeout(function(){URL.revokeObjectURL(u);},2000);
+      var u=URL.createObjectURL(b),x=document.createElement('a');x.href=u;x.download='alpha-applications.csv';document.body.appendChild(x);x.click();x.remove();setTimeout(function(){URL.revokeObjectURL(u);},2000);
     });
   };
   wireRows();

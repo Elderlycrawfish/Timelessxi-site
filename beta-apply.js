@@ -39,7 +39,7 @@ function signedOut(open){
   if(open){
     show('<div class="ba-card ba-center"><h2>Sign in to apply</h2><p class="ba-muted">We use Discord so we know who you are and can reach you. We only see your Discord name and picture.</p>'+discordBtn('Sign in with Discord')+'<p class="ba-muted" style="font-size:13.5px;margin-top:16px">The form takes about five minutes.</p></div>');
   }else{
-    show('<div class="ba-card ba-center"><h2>Applications open soon</h2><p class="ba-muted">The next round of beta sign-ups is announced on the Discord first.</p><a class="btn" href="https://discord.gg/NUnJErbmh">Join the Discord</a><p style="margin-top:22px;font-size:13.5px"><a class="ba-muted" href="'+loginUrl()+'">Already applied? Sign in to check</a></p></div>');
+    show('<div class="ba-card ba-center"><h2>Applications open soon</h2><p class="ba-muted">The next round of alpha sign-ups is announced on the Discord first.</p><a class="btn" href="https://discord.gg/NUnJErbmh">Join the Discord</a><p style="margin-top:22px;font-size:13.5px"><a class="ba-muted" href="'+loginUrl()+'">Already applied? Sign in to check</a></p></div>');
   }
 }
 
@@ -140,8 +140,8 @@ function formView(){
 
 var STATUS_TEXT={
   pending:['Application received','Thanks! We read every application ourselves. You’ll hear from us on Discord, so keep an eye on your messages and the Timeless XI server.'],
-  accepted:['You’re in!','Welcome to the beta. Check the tester channel on the Timeless XI Discord for what comes next.'],
-  waitlist:['You’re on the waitlist','Thanks for applying. The beta is full for now, and we’ll reach out on Discord if a spot opens up.'],
+  accepted:['You’re in!','Welcome to the closed alpha. Check the tester channel on the Timeless XI Discord for what comes next.'],
+  waitlist:['You’re on the waitlist','Thanks for applying. The alpha is full for now, and we’ll reach out on Discord if a spot opens up.'],
   declined:['Thanks for applying','We can’t bring you in this round. We’d love to see you when the doors open to everyone.']
 };
 function statusView(){
