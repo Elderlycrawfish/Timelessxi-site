@@ -29,12 +29,12 @@
 <section class="phero"><div class="narrow">
 <p class="eyebrow">My Account</p>
 <h1 class="h1" id="ac-title">Log In</h1>
-<p class="lead" id="ac-lead">Create your game account. One login for everything.<br>Log in to manage your account, characters and more.</p>
+<p class="lead" id="ac-lead">Log in to manage your account, characters and more.<br>New accounts are invitation-only during the closed alpha: <a href="alpha.html">apply to join</a>.</p>
 </div></section>
 <section class="sec tight"><div class="wrap">
 <div id="ac-out" class="ac-out" hidden>
 <div class="ac-card ac-form">
-<div class="ac-tabs" role="tablist"><button type="button" class="ac-tab" id="tab-login" aria-selected="true">Log In</button><button type="button" class="ac-tab" id="tab-reg" aria-selected="false">Create Account</button></div>
+<div class="ac-tabs" role="tablist"><button type="button" class="ac-tab" id="tab-login" aria-selected="true">Log In</button><button type="button" class="ac-tab" id="tab-reg" aria-selected="false" hidden>Create Account</button></div>
 <form id="f-login" autocomplete="on">
 <label class="fld"><span>Username</span><input id="l-user" name="username" autocomplete="username" maxlength="16" required></label>
 <label class="fld"><span>Password</span><input id="l-pass" name="password" type="password" autocomplete="current-password" maxlength="32" required></label>
@@ -122,8 +122,10 @@ var API="https://api.timelessxi.gg";
     var ic=el.querySelector('.ac-icw'); if(ic) ic.innerHTML=iconHtml(id,it,+(ic.dataset.sz||32)); var n=el.querySelector('.ac-nm'); if(n) n.textContent=it?it.name:'Item #'+id;});});}
   // ---------- logged out
   function showOut(){ acct('Log In'); var ph=document.querySelector('.phero'); if(ph) ph.classList.remove('ax-slim'); $('ac-in').hidden=true; $('ac-out').hidden=false; $('ac-title').textContent='Log In'; }
-  function tab(reg){$('tab-login').setAttribute('aria-selected',!reg);$('tab-reg').setAttribute('aria-selected',reg);$('f-login').hidden=reg;$('f-reg').hidden=!reg;$('ac-title').textContent=reg?'Create Account':'Log In';}
+  var REG_OPEN=false;   // account sign-up on the website (off during the closed alpha)
+  function tab(reg){reg=reg&&REG_OPEN; $('tab-login').setAttribute('aria-selected',!reg);$('tab-reg').setAttribute('aria-selected',reg);$('f-login').hidden=reg;$('f-reg').hidden=!reg;$('ac-title').textContent=reg?'Create Account':'Log In';}
   $('tab-login').onclick=function(){tab(false);}; $('tab-reg').onclick=function(){tab(true);};
+  if(REG_OPEN) $('tab-reg').hidden=false;
   if(location.hash==='#register') tab(true);
   $('f-login').onsubmit=function(e){e.preventDefault(); var m=$('l-msg'); m.textContent='Logging in…'; m.className='ac-msg';
     api('/api/login',{method:'POST',body:{username:$('l-user').value.trim(),password:$('l-pass').value,remember:$('l-rem').checked}})
