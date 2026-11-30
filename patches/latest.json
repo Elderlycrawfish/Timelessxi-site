@@ -1,15 +1,15 @@
 {
- "version": "2026.11.30b",
- "published": "2026-11-30T06:16:00Z",
- "notes": "Faces fix: contact shadow removed (dark eyes and streaks), centre seam line fixed on every face, Hume F 2 and F 6 hairlines corrected (needs build 18)",
+ "version": "2026.11.30c",
+ "published": "2026-11-30T06:42:13Z",
+ "notes": "Faces fix: the line down the middle of the face (forehead and nose) smoothed on every face (needs build 18)",
  "json": {
-  "url": "https://timelessxi.gg/patches/2026.11.30b/timeless_patches.json",
-  "sha1": "cc582482b94f653bed282d61b67d522673d0eae3",
+  "url": "https://timelessxi.gg/patches/2026.11.30c/timeless_patches.json",
+  "sha1": "36b9a8efea13a71441b084b4883b1955db252e05",
   "size": 817114
  },
  "bin": {
-  "url": "https://timelessxi.gg/patches/2026.11.30b/timeless_patches.bin",
-  "sha1": "f923dfbb5b1969d952cc4d315684e403a4cad5b8",
+  "url": "https://timelessxi.gg/patches/2026.11.30c/timeless_patches.bin",
+  "sha1": "af5c40810f9849f0c01acf893b9dc6cbb71efcb8",
   "size": 27829130
  },
  "launcher": {
@@ -19,16 +19,16 @@
   "size": 19070162
  },
  "hd": {
-  "version": "hd-2026.11.30b",
+  "version": "hd-2026.11.30c",
   "json": {
-   "url": "https://timelessxi.gg/patches/hd/hd-2026.11.30b/timeless_patches.json",
-   "sha1": "bf770644daf68df27e6f0b4d65a8e70c851ff89a",
+   "url": "https://timelessxi.gg/patches/hd/hd-2026.11.30c/timeless_patches.json",
+   "sha1": "520823b86d1c47bd3038d1572c33359ffb6bb4b3",
    "size": 44585
   },
   "bin": {
-   "url": "https://timelessxi.gg/patches/hd/hd-2026.11.30b/timeless_hd.bin.gz",
-   "sha1": "0a6e2f5823a2471b7a4a605932b009e8c8203c7e",
-   "size": 36846030
+   "url": "https://timelessxi.gg/patches/hd/hd-2026.11.30c/timeless_hd.bin.gz",
+   "sha1": "e27c544a4fd136ea96ee96d971c594f120cf7569",
+   "size": 36841342
   }
  },
  "setup": {
