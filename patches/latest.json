@@ -1,15 +1,15 @@
 {
- "version": "2026.11.30c",
- "published": "2026-11-30T06:42:13Z",
- "notes": "Faces fix: the line down the middle of the face (forehead and nose) smoothed on every face (needs build 18)",
+ "version": "2026.12.01",
+ "published": "2026-12-01T13:38:23Z",
+ "notes": "HD hair rework: every hairstyle redone with fine strands, clean light colours and crisp hairlines; ears, ties and earrings keep their own colours (needs build 20)",
  "json": {
-  "url": "https://timelessxi.gg/patches/2026.11.30c/timeless_patches.json",
-  "sha1": "36b9a8efea13a71441b084b4883b1955db252e05",
-  "size": 817114
+  "url": "https://timelessxi.gg/patches/2026.12.01/timeless_patches.json",
+  "sha1": "f7da2e989c1fac5eb134d5316296ce59b22e879c",
+  "size": 817113
  },
  "bin": {
-  "url": "https://timelessxi.gg/patches/2026.11.30c/timeless_patches.bin",
-  "sha1": "af5c40810f9849f0c01acf893b9dc6cbb71efcb8",
+  "url": "https://timelessxi.gg/patches/2026.12.01/timeless_patches.bin",
+  "sha1": "29f8252580401ec018ee826b1a3844d261562c42",
   "size": 27829130
  },
  "launcher": {
@@ -19,16 +19,16 @@
   "size": 19070162
  },
  "hd": {
-  "version": "hd-2026.11.30c",
+  "version": "hd-2026.12.01",
   "json": {
-   "url": "https://timelessxi.gg/patches/hd/hd-2026.11.30c/timeless_patches.json",
-   "sha1": "520823b86d1c47bd3038d1572c33359ffb6bb4b3",
-   "size": 44585
+   "url": "https://timelessxi.gg/patches/hd/hd-2026.12.01/timeless_patches.json",
+   "sha1": "cbdda30efb54a41e739c153494f76eb4868a3f4d",
+   "size": 44584
   },
   "bin": {
-   "url": "https://timelessxi.gg/patches/hd/hd-2026.11.30c/timeless_hd.bin.gz",
-   "sha1": "e27c544a4fd136ea96ee96d971c594f120cf7569",
-   "size": 36841342
+   "url": "https://timelessxi.gg/patches/hd/hd-2026.12.01/timeless_hd.bin.gz",
+   "sha1": "33de185bc1121d27667de48273837dd85f9861f5",
+   "size": 40943188
   }
  },
  "setup": {
