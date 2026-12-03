@@ -838,6 +838,9 @@ background:radial-gradient(ellipse 48% 30% at 50% 26%,rgba(40,52,74,.32),rgba(40
 .oh-big{font-family:var(--serif);font-size:68px;line-height:1;color:var(--accent)}
 .oh-sub{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:-4px}
 .oh-dots{display:flex;gap:8px}.oh-dots i{width:30px;height:30px;border-radius:50%;border:1px solid rgba(255,255,255,.12)}
+.oh-media{margin:0 0 6px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#0b0d13}
+.oh-media video,.oh-media img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.oh-media figcaption{padding:8px 12px;font-size:12px;letter-spacing:.08em;color:var(--muted)}
 .oh-soon{align-self:flex-start;padding:4px 10px;border:1px solid #e3c98e;border-radius:999px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#e3c98e}
 @media (max-width:900px){.oh-grid{grid-template-columns:1fr 1fr}.oh,.oh.big{grid-column:span 1}}
 @media (max-width:600px){.oh-grid{grid-template-columns:1fr}}
