@@ -73,14 +73,14 @@ a.drop:hover,a.drop:focus{color:var(--bright);border-bottom-color:var(--accent);
 <div class="wt-page"><div class="wt-wall wall-nm" aria-hidden="true"></div><section class="phero" style="padding-bottom:40px"><div class="narrow">
 <p class="eyebrow">Notorious Monster Tracker</p>
 <h1 class="h1">Know when they’re up.</h1>
-<p class="lead" style="max-width:700px">Every notorious monster on Timeless XI respawns on a <strong style="color:var(--text)">set timer</strong>, and there are <strong style="color:var(--text)">no placeholders</strong>. No lottery pops and no hours of farming the wrong monster: when the timer runs out, the NM is back.</p>
-<p class="lead" style="max-width:700px">Use this list to plan your routes and hunt in real time. Search by name, zone or drop to see what’s up, the countdown to each spawn, the primary drop and its drop rate, kills since it last dropped, and who defeated it last.</p>
+<p class="lead" style="max-width:700px">Every notorious monster on this list respawns on a <strong style="color:var(--text)">set timer</strong> or within a <strong style="color:var(--text)">set window</strong>, and there are <strong style="color:var(--text)">no placeholders</strong>. No lottery pops and no hours of farming the wrong monster: when the timer runs out, the NM is back.</p>
+<p class="lead" style="max-width:700px">Use this list to plan your routes and hunt in real time. Search by name, zone or drop to see what’s up, the countdown to each spawn, the primary drop and its drop rate, and who defeated it last.</p>
 <div class="divider" aria-hidden="true"><span></span><i></i><span></span></div>
 </div></section>
 <section class="sec" style="padding-top:8px"><div class="wrap">
 <div id="nm-live" class="callout" style="flex-direction:row;flex-wrap:wrap;align-items:center;gap:16px;margin-bottom:22px">
 <span class="tx-pulse" aria-hidden="true"></span>
-<div style="flex:1 1 380px"><strong style="color:var(--text)">Live status turns on at launch.</strong> <span class="muted">Until then you can browse every NM, its respawn timer and its primary drop. Up / awaiting status, countdowns, kills since the last drop and the last victor appear once the server is open.</span></div>
+<div style="flex:1 1 380px"><strong style="color:var(--text)">Live status turns on at launch.</strong> <span class="muted">Until then you can browse every NM, its respawn timer and its primary drop. Up / awaiting status, countdowns and the last victor appear once the server is open.</span></div>
 </div>
 <div class="nm-stats" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:22px">
 <div class="nmst"><b id="st-total">–</b><span>notorious monsters tracked</span></div>
@@ -91,18 +91,18 @@ a.drop:hover,a.drop:focus{color:var(--bright);border-bottom-color:var(--accent);
 <form id="nm-form" role="search" style="display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:16px" onsubmit="return false">
 <label class="fld" style="flex:2 1 320px"><span>Search NMs, zones or drops</span><input id="nm-q" type="search" placeholder="e.g. Leaping Lizzy, Beadeaux, Ridill" autocomplete="off"></label>
 <label class="fld" style="flex:1 1 170px"><span>Status</span><select id="nm-status"><option value="all">All</option><option value="up">Up now</option><option value="waiting">Awaiting spawn</option></select></label>
-<label class="fld" style="flex:1 1 200px"><span>Sort by</span><select id="nm-sort"><option value="status">Spawned first</option><option value="name">Name A–Z</option><option value="zone">Zone</option><option value="level">Level</option><option value="respawn">Respawn timer</option><option value="rate">Drop rate (rarest first)</option><option value="kills">Kills since drop</option></select></label>
+<label class="fld" style="flex:1 1 200px"><span>Sort by</span><select id="nm-sort"><option value="status">Spawned first</option><option value="name">Name A–Z</option><option value="zone">Zone</option><option value="level">Level</option><option value="respawn">Respawn timer</option><option value="rate">Drop rate (rarest first)</option></select></label>
 </form>
 <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 18px;margin:0 0 10px;font-size:14px"><p id="nm-count" class="muted" style="margin:0" aria-live="polite"></p><p class="muted" style="margin:0"><span style="color:var(--accent)">&#9670;</span> Drop rates are base rates with <strong style="color:var(--text)">no Treasure Hunter applied</strong>. Hover over (or tap) a drop to see the item’s details and its drop rate with Treasure Hunter 2.</p></div>
-<div class="tblbox"><table class="tbl nmtbl"><thead><tr><th scope="col">Notorious Monster</th><th scope="col">Status</th><th scope="col">Respawn</th><th scope="col">Primary drop</th><th scope="col">Kills since drop</th><th scope="col">Last defeated by</th></tr></thead><tbody id="nm-body"><tr><td colspan="6" class="muted">Loading notorious monsters…</td></tr></tbody></table></div>
+<div class="tblbox"><table class="tbl nmtbl"><thead><tr><th scope="col">Notorious Monster</th><th scope="col">Status</th><th scope="col">Respawn</th><th scope="col">Primary drop</th><th scope="col">Last defeated by</th></tr></thead><tbody id="nm-body"><tr><td colspan="5" class="muted">Loading notorious monsters…</td></tr></tbody></table></div>
 <nav id="nm-pages" aria-label="Pages" style="display:flex;gap:10px;justify-content:center;align-items:center;margin-top:18px"></nav>
 <div id="hnm" style="margin-top:56px">
 <p class="eyebrow">High-level notorious monsters</p>
-<h2 class="h2" style="margin:6px 0 10px">The six HNMs</h2>
-<p class="muted" style="max-width:720px;margin:0 0 18px">The land kings and dragons of Vana’diel. Unlike regular NMs, they spawn within a window rather than on a fixed timer, and each guards drops that alliances plan around.</p>
-<div class="tblbox"><table class="tbl nmtbl"><thead><tr><th scope="col">Notorious Monster</th><th scope="col">Status</th><th scope="col">Respawn</th><th scope="col">Primary drop</th><th scope="col">Kills since drop</th><th scope="col">Last defeated by</th></tr></thead><tbody id="hnm-body"><tr><td colspan="6" class="muted">Loading…</td></tr></tbody></table></div>
+<h2 class="h2" style="margin:6px 0 10px">The <span id="hnm-n">16</span> HNMs</h2>
+<p class="muted" style="max-width:720px;margin:0 0 18px">The land kings, wyrms and great beasts of Vana’diel. Most spawn within a window of a day or more rather than on a fixed timer, and each guards drops that alliances plan around.</p>
+<div class="tblbox"><table class="tbl nmtbl"><thead><tr><th scope="col">Notorious Monster</th><th scope="col">Status</th><th scope="col">Respawn</th><th scope="col">Primary drop</th><th scope="col">Last defeated by</th></tr></thead><tbody id="hnm-body"><tr><td colspan="5" class="muted">Loading…</td></tr></tbody></table></div>
 </div>
-<p class="muted" style="font-size:13px;margin-top:22px">Primary drop = the highest-level piece of gear the NM drops (or its rarest item when it drops no gear); drop rates are the base rates from the server’s drop tables with no Treasure Hunter (TH) applied, so Treasure Hunter will raise them; each item’s pop-out also shows its rate at TH2, using the server’s Treasure Hunter table. Drops that come from a guaranteed group (for example "always one of these") aren’t changed by Treasure Hunter. Item details and icons are the game’s own item text; click an item to open it on FFXIAH, or an NM’s name to open its BG Wiki page. Hovering over an NM’s name shows its picture from BG Wiki; where BG Wiki has no picture of that NM, it shows its monster family instead. Respawn = the NM’s timer after it’s defeated; time-of-day and weather requirements still apply. HNMs are listed in their own section below the main list and spawn in windows shown once live data is on. Racing for a claim is fair; see the <a href="rules.html#holding-monsters">rules on holding monsters</a> for NM etiquette.</p>
+<p class="muted" style="font-size:13px;margin-top:22px">Primary drop = the highest-level piece of gear the NM drops (or its rarest item when it drops no gear); drop rates are the base rates from the server’s drop tables with no Treasure Hunter (TH) applied, so Treasure Hunter will raise them; each item’s pop-out also shows its rate at TH2, using the server’s Treasure Hunter table. Drops that come from a guaranteed group (for example "always one of these") aren’t changed by Treasure Hunter. Item details and icons are the game’s own item text; click an item to open it on FFXIAH, or an NM’s name to open its BG Wiki page. Hovering over an NM’s name shows its picture from BG Wiki; where BG Wiki has no picture of that NM, it shows its monster family instead. Respawn = the NM’s timer after it’s defeated, or the window it spawns in (for example 21–24h: some time between 21 and 24 hours after its last defeat); time-of-day and weather requirements still apply. The land kings spawn on their zone’s own window or from their ??? pop. HNMs are listed in their own section below the main list. Racing for a claim is fair; see the <a href="rules.html#holding-monsters">rules on holding monsters</a> for NM etiquette.</p>
 </div></section></div>
 <footer class="tx-foot"><div class="wrap">
 <div class="cols">
@@ -125,22 +125,29 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
 <script>try{if(localStorage.getItem('txToken')||sessionStorage.getItem('txToken'))document.querySelectorAll('.tx-acct').forEach(function(a){a.textContent='My Account';});}catch(e){}</script>
 <script>
 (function(){
-  // Live feed: set this to the server's status endpoint at launch. JSON shape (keyed by NM id):
-  // {"updated":"ISO time","nms":{"<id>":{"status":"up"|"waiting","nextSpawn":<unix s|null>,"lastKill":<unix s>,"lastKiller":"Name","killsSinceDrop":<n>}}}
-  var LIVE_URL = '';
+  // Live feed (timeless-server tools/timeless/live_feed.py). JSON shape (NMs keyed by mob id):
+  // {"updated":"ISO time","online":true,"nms":{"<id>":{"status":"up"|"waiting","nextSpawn":<unix s>,"lastKill":<unix s>,"lastKiller":"Name"}}}
+  // Until the feed answers (before launch, or while the server is down) every NM shows "At launch".
+  var LIVE_URL = 'https://live.timelessxi.gg/status.json';
   var PER = 25, page = 0, all = [], hnms = [], live = null;
   var $ = function(id){return document.getElementById(id);};
   function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
   function dur(sec){ if(sec==null) return '—'; sec=Math.max(0,Math.round(sec)); var h=Math.floor(sec/3600), m=Math.floor(sec%3600/60), s=sec%60;
     if(h>=24){var d=Math.floor(h/24); return d+'d '+(h%24)+'h';} if(h) return h+'h'+(m?' '+m+'m':''); if(m) return m+'m'+(s?' '+s+'s':''); return s+'s'; }
   function L(n){ return live && live.nms ? live.nms[n.id] : null; }
+  function resp(n){ return n.respawn || (n.window ? n.window[0] : null); }
+  function respText(n){ if(n.respawn) return dur(n.respawn); if(!n.window) return 'Window';
+    var a=n.window[0], b=n.window[1]; if(a===b) return dur(a);
+    if(a%86400===0 && b%86400===0) return (a/86400)+'–'+(b/86400)+' days';
+    return (a%3600||b%3600) ? dur(a)+'–'+dur(b) : (a/3600)+'–'+(b/3600)+'h'; }
+  function ago(t){ var s=Date.now()/1000-t; if(s<3600) return Math.max(1,Math.round(s/60))+'m ago'; if(s<86400) return Math.round(s/3600)+'h ago'; return Math.round(s/86400)+'d ago'; }
   function state(n){ var x=L(n), now=Date.now()/1000; if(!x) return {k:'na'}; if(x.status==='up') return {k:'up'};
     if(x.nextSpawn && x.nextSpawn>now) return {k:'eta', t:x.nextSpawn-now}; return {k:'due'}; }
   function statusHtml(n){ var s=state(n);
     if(s.k==='up') return '<span class="st up"><i></i>Up now</span>';
     if(s.k==='eta') return '<span class="st"><i></i>Spawns in '+dur(s.t)+'</span>';
     if(s.k==='due') return '<span class="st due"><i></i>Due now</span>';
-    return '<span class="st"><i></i>At launch</span>'; }
+    return '<span class="st"><i></i>'+(live?'No report yet':'At launch')+'</span>'; }
   function rank(n){ var s=state(n); return s.k==='up'?0:s.k==='due'?1:s.k==='eta'?2+s.t/1e6:3; }
   function filtered(){
     var q=$('nm-q').value.trim().toLowerCase(), st=$('nm-status').value, so=$('nm-sort').value;
@@ -151,16 +158,15 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
     var by={name:function(a,b){return a.name.localeCompare(b.name);},
       zone:function(a,b){return a.zone.localeCompare(b.zone)||a.name.localeCompare(b.name);},
       level:function(a,b){return ((a.level||[0])[0]-(b.level||[0])[0])||a.name.localeCompare(b.name);},
-      respawn:function(a,b){return ((a.respawn||9e9)-(b.respawn||9e9))||a.name.localeCompare(b.name);},
+      respawn:function(a,b){return ((resp(a)||9e9)-(resp(b)||9e9))||a.name.localeCompare(b.name);},
       rate:function(a,b){return ((a.drop?a.drop.rate:999)-(b.drop?b.drop.rate:999))||a.name.localeCompare(b.name);},
-      kills:function(a,b){var x=L(a),y=L(b);return ((y?y.killsSinceDrop||0:-1)-(x?x.killsSinceDrop||0:-1))||a.name.localeCompare(b.name);},
       status:function(a,b){return (rank(a)-rank(b))||a.name.localeCompare(b.name);}};
     return r.sort(by[so]||by.status); }
   function render(){
     var r=filtered(), pages=Math.max(1,Math.ceil(r.length/PER)); if(page>=pages) page=pages-1;
     var rows=r.slice(page*PER,(page+1)*PER).map(rowHtml).join('');
     $('hnm-body').innerHTML=hnms.slice().sort(function(a,b){return (rank(a)-rank(b))||a.name.localeCompare(b.name);}).map(rowHtml).join('');
-    $('nm-body').innerHTML=rows||'<tr><td colspan="6" class="muted">No notorious monsters match that search.</td></tr>';
+    $('nm-body').innerHTML=rows||'<tr><td colspan="5" class="muted">No notorious monsters match that search.</td></tr>';
     RENDER_REST(r,pages);
   }
   function rowHtml(n){ var x=L(n);
@@ -168,24 +174,26 @@ document.addEventListener('keydown',function(e){if(e.key==='Escape')document.que
       var drop=n.drop?'<a class="drop" data-item="'+n.drop.itemId+'" data-rate="'+(n.drop.rate!=null?n.drop.rate:'')+'" data-th2="'+(n.drop.th2!=null?n.drop.th2:'')+'" href="https://www.ffxiah.com/item/'+n.drop.itemId+'" target="_blank" rel="noopener">'+esc(n.drop.item)+'</a><span class="rate">'+(n.drop.rate!=null?'Drop rate: '+n.drop.rate+'%':'Drop rate: to be announced')+'</span>':'—';
       return '<tr><th scope="row"><a class="nm-name" data-nm="'+esc(n.name)+'" data-zone="'+esc(n.zone)+(lv?' · '+lv:'')+'" href="'+wikiUrl(n.name)+'" target="_blank" rel="noopener">'+esc(n.name)+'</a>'+(n.type==='HNM'?'<span class="hnm">HNM</span>':'')+'<span class="nm-sub">'+esc(n.zone)+(lv?' · '+lv:'')+'</span></th>'
         +'<td data-label="Status">'+statusHtml(n)+'</td>'
-        +'<td data-label="Respawn">'+(n.respawn?dur(n.respawn):'Window')+'</td>'
+        +'<td data-label="Respawn">'+respText(n)+'</td>'
         +'<td data-label="Primary drop">'+drop+'</td>'
-        +'<td data-label="Kills since drop">'+(x&&x.killsSinceDrop!=null?x.killsSinceDrop:'—')+'</td>'
-        +'<td data-label="Last defeated by">'+(x&&x.lastKiller?esc(x.lastKiller):'—')+'</td></tr>'; }
+        +'<td data-label="Last defeated by">'+(x&&x.lastKiller?esc(x.lastKiller)+(x.lastKill?'<span class="rate">'+ago(x.lastKill)+'</span>':''):(x&&x.lastKill?'Defeated '+ago(x.lastKill):'—'))+'</td></tr>'; }
   function RENDER_REST(r,pages){
     $('nm-count').textContent=r.length+' of '+all.length+' notorious monsters'+(r.length>PER?' · page '+(page+1)+' of '+pages:'');
     var nav=$('nm-pages'); nav.innerHTML='';
     if(pages>1){ var mk=function(t,p,dis){var b=document.createElement('button');b.type='button';b.className='pg';b.textContent=t;b.disabled=dis;b.onclick=function(){page=p;render();document.getElementById('nm-form').scrollIntoView({behavior:'smooth'});};nav.appendChild(b);};
       mk('Previous',page-1,page===0); var sp=document.createElement('span');sp.className='muted';sp.style.fontSize='14px';sp.textContent=(page+1)+' / '+pages;nav.appendChild(sp); mk('Next',page+1,page>=pages-1); }
     var up=0,wait=0; all.concat(hnms).forEach(function(n){var k=state(n).k; if(k==='up')up++; else if(k==='eta'||k==='due')wait++;});
-    $('st-total').textContent=all.length+hnms.length; $('st-hnm').textContent=hnms.length;
+    $('st-total').textContent=all.length+hnms.length; $('st-hnm').textContent=hnms.length; $('hnm-n').textContent=hnms.length;
     $('st-up').textContent=live?up:'–'; $('st-wait').textContent=live?wait:'–';
   }
   ['nm-q','nm-status','nm-sort'].forEach(function(id){ $(id).addEventListener('input',function(){page=0;render();}); });
   var q=new URLSearchParams(location.search).get('q'); if(q) $('nm-q').value=q;
   fetch('data/nms.json').then(function(r){return r.json();}).then(function(d){ all=d.nms.filter(function(n){return n.type!=='HNM';}); hnms=d.nms.filter(function(n){return n.type==='HNM';}); render(); pollLive(); });
+  var liveIdle=$('nm-live').innerHTML;
   function pollLive(){ if(!LIVE_URL) return;
-    fetch(LIVE_URL,{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){ live=d;
+    fetch(LIVE_URL,{cache:'no-store'}).then(function(r){return r.json();}).then(function(d){
+      if(!d.online || !d.nms){ if(live){ live=null; $('nm-live').innerHTML=liveIdle; render(); } return; }
+      live=d;
       $('nm-live').innerHTML='<span class="tx-pulse" aria-hidden="true"></span><div><strong style="color:var(--text)">Live from the server.</strong> <span class="muted">Updated '+new Date(d.updated).toLocaleTimeString()+'.</span></div>'; render(); })
     .catch(function(){}).then(function(){ setTimeout(pollLive,60000); }); }
   setInterval(function(){ if(live && !card.classList.contains('on')) render(); },1000);
