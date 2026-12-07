@@ -12,8 +12,8 @@ Reads, from the server:
   scripts/combat/basic/treasure_hunter.lua    the Treasure Hunter table (the TH2 figure)
   sql/item_basic.sql, sql/item_equipment.sql  item names and gear levels
 
-Which NMs: every NM on a fixed timer (timed_nms) or a respawn window (the HNMs and scripted windows such as
-Simurgh, Roc or Argus). NMs that stay on the lottery or pop from a ??? are left out: the tracker promises timers.
+Which NMs: every NM on a fixed timer: the former lottery NMs (modules/timed_nms) and the former window NMs
+(modules/fixed_nm_timers: Simurgh, Roc, Argus, Tiamat...), plus the six Land Kings (HNMs). ??? pops are left out.
 
 Featured ("primary") drop: the highest-level piece of gear the NM drops, or its rarest item when it drops no gear.
 FEATURED below keeps the choices made by hand. Rates: chance of at least one copy per kill (an item can drop from
@@ -32,10 +32,10 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parents[1]
 SERVER = Path(sys.argv[1] if len(sys.argv) > 1 else SITE.parent / "timeless-server").resolve()
 
-# HNMs: listed in their own section of the page
-HNM = {"Adamantoise", "Aspidochelone", "Behemoth", "King_Behemoth", "Fafnir", "Nidhogg",
-       "Tiamat", "Jormungand", "Vrtra", "King_Vinegarroon", "Cerberus", "Hydra", "Khimaira", "Serket",
-       "Simurgh", "Roc"}
+# HNMs: the six Land Kings, listed in their own section of the page (the only NMs not on a fixed timer)
+HNM = {"Adamantoise", "Aspidochelone", "Behemoth", "King_Behemoth", "Fafnir", "Nidhogg"}
+# HQ kings: they replace their NQ king (a kill count and a 3 day wait), no timer of their own
+HQ_KINGS = {"Tzee_Xicu_the_Manifest", "Overlord_Bakgodek", "Chariotbuster_Byakzak"}
 
 # Featured drop chosen by hand (template key -> item id); everything else follows the rule above.
 FEATURED = {
@@ -43,8 +43,7 @@ FEATURED = {
     "Aspidochelone": 1325,    # Aquarian Abjuration: Body (was Heavy Cuirass, an Adamantoise drop)
     "Simurgh": 15736,         # Trotter Boots
 }
-# Windows shorter than this are ordinary respawns (a few minutes), not camps
-MIN_WINDOW = 3600
+
 
 # Display names the server spells without apostrophes or spaces
 NAME_FIX = {
@@ -59,7 +58,9 @@ ZONE_FIX = {16: "Promyvion - Holla", 18: "Promyvion - Dem", 20: "Promyvion - Mea
             145: "Giddeus", 147: "Beadeaux", 150: "Monastic Cavern", 151: "Castle Oztroja",
             160: "Den of Rancor", 167: "Bostaunieux Oubliette", 169: "Toraimarai Canal", 173: "Korroloka Tunnel",
             177: "Ve'Lugannon Palace", 178: "The Shrine of Ru'Avitau", 192: "Inner Horutoto Ruins",
-            195: "The Eldieme Necropolis", 196: "Gusgen Mines", 205: "Ifrit's Cauldron"}
+            195: "The Eldieme Necropolis", 196: "Gusgen Mines", 205: "Ifrit's Cauldron",
+            29: "Riverne - Site #B01", 30: "Riverne - Site #A01", 34: "Grand Palace of Hu'Xzoi",
+            157: "Middle Delkfutt's Tower", 158: "Upper Delkfutt's Tower", 184: "Lower Delkfutt's Tower", 11: "Oldton Movalpolos"}
 
 
 def load_atlas():
@@ -182,15 +183,17 @@ def main():
         ids = [e["id"]] + (e.get("ids") or [])
         sp = e["spawn"]
         t = next((timer[i] for i in ids if i in timer), None)
-        window = sp.get("timer")
-        if window and window[0] < MIN_WINDOW:
-            window = None
+        window = sp.get("timer")  # modules/fixed_nm_timers: the Atlas gives it as min = max
+        if e["key"] in HQ_KINGS:
+            continue
+        if t is None and window and window[0] == window[1]:
+            t, window = window[0], None
         king = sp.get("king")
         if t is None and not window and not king:
             continue  # lottery, ??? pop or a short plain respawn: not a camp the tracker follows
         prev = next((old_by_id[i] for i in ids if i in old_by_id), None)
         name = prev["name"] if prev else NAME_FIX.get(e["name"], e["name"])
-        zone = zone_names.get(e["zone"]) or ZONE_FIX.get(e["zone"]) or e["_folder"].replace("_", " ").title()
+        zone = ZONE_FIX.get(e["zone"]) or zone_names.get(e["zone"]) or e["_folder"].replace("_", " ").title()
         rs = rolls(e.get("drops"))
         pick = FEATURED.get(e["key"])
         if pick not in rs:
