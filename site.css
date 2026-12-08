@@ -164,7 +164,7 @@ code,.cmd{font-family:var(--mono);color:var(--accent);font-size:.92em}
 .tx-foot h4{margin:0 0 10px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent);font-weight:500}
 .tx-foot nav a{display:block;color:var(--muted);text-decoration:none;font-size:14px;padding:5px 0}
 .tx-foot nav a:hover{color:#fff}
-.tx-foot .legal{margin:36px 0 0;font-size:13px;color:var(--muted);max-width:860px}
+.tx-foot .legal{margin:36px 0 0;font-size:13px;color:var(--muted);max-width:860px}.legal+.legal{margin-top:10px}
 
 /* item pop-out (NM Tracker, job quest rewards) */
 a.drop{color:var(--text);text-decoration:none;border-bottom:1px dotted #5a6a85;cursor:help}
