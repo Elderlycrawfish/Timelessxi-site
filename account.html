@@ -62,7 +62,7 @@
 <p class="muted" style="font-size:13.5px">The website is view-only: nothing here moves items, gil or listings. New to Timeless XI? Start with <a href="getting-started.html">First Steps</a>.</p>
 </div>
 </div>
-<div id="ac-down" class="callout" hidden><span class="tx-pulse" aria-hidden="true"></span><div><strong style="color:var(--text)">Accounts open when the server does</strong> <span class="muted">Log in and sign-up connect to the game server, which isn’t open yet. Follow the launch in the <a href="/discord/">Discord</a>.</span></div></div>
+<div id="ac-down" class="callout" hidden><span class="tx-pulse" aria-hidden="true"></span><div><strong style="color:var(--text)">Can’t reach the server right now</strong> <span class="muted">Logging in needs the game server. Try again in a few minutes, or check the <a href="/discord/">Discord</a> for news.</span></div></div>
 <div id="ac-in" hidden>
 <div class="ax-topbar"><div class="ax-picks" id="ac-chars" role="tablist" aria-label="Characters"></div><button type="button" class="btn-ghost sm" id="ac-logout">Log Out</button></div>
 <div id="ac-none" class="callout" hidden><div><strong style="color:var(--text)">No characters yet</strong> <span class="muted">Create one in game and it appears here. See <a href="getting-started.html">First Steps</a>.</span></div></div>
@@ -126,8 +126,8 @@ var API="https://api.timelessxi.gg";
   var REG_OPEN=false;   // account sign-up on the website (off during the closed alpha)
   function tab(reg){reg=reg&&REG_OPEN; $('tab-login').setAttribute('aria-selected',!reg);$('tab-reg').setAttribute('aria-selected',reg);$('f-login').hidden=reg;$('f-reg').hidden=!reg;$('ac-title').textContent=reg?'Create Account':'Log In';}
   $('tab-login').onclick=function(){tab(false);}; $('tab-reg').onclick=function(){tab(true);};
-  if(REG_OPEN) $('tab-reg').hidden=false;
-  if(location.hash==='#register') tab(true);
+  // The tab shows only while the server allows sign-up (login.lua ACCOUNT_CREATION, from /api/status)
+  function regOpen(on){REG_OPEN=!!on; $('tab-reg').hidden=!REG_OPEN; if(!REG_OPEN) tab(false); else if(location.hash==='#register') tab(true);}
   $('f-login').onsubmit=function(e){e.preventDefault(); var m=$('l-msg'); m.textContent='Logging in…'; m.className='ac-msg';
     api('/api/login',{method:'POST',body:{username:$('l-user').value.trim(),password:$('l-pass').value,remember:$('l-rem').checked}})
     .then(function(d){setTok(d.token,$('l-rem').checked); $('l-pass').value=''; m.textContent=''; showIn(d);})
@@ -569,7 +569,7 @@ var API="https://api.timelessxi.gg";
   // ---------- start
   var hv=(location.hash.match(/&(items|ah|skills)/)||[])[1]; if(hv) view=hv;
   if(tok()) api('/api/me').then(showIn).catch(function(e){ if(e.status){setTok(null); showOut();} else { $('ac-down').hidden=false; showOut(); } });
-  else { showOut(); api('/api/status').catch(function(){ $('ac-down').hidden=false; }); }
+  else { showOut(); api('/api/status').then(function(d){ regOpen(d.accountCreation); }).catch(function(){ $('ac-down').hidden=false; }); }
 })();
 </script>
 </body>
