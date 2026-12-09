@@ -839,7 +839,7 @@ background:radial-gradient(ellipse 48% 30% at 50% 26%,rgba(40,52,74,.32),rgba(40
 .oh-sub{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin-top:-4px}
 .oh-dots{display:flex;gap:8px}.oh-dots i{width:30px;height:30px;border-radius:50%;border:1px solid rgba(255,255,255,.12)}
 .oh.big.has-vert{display:grid;grid-template-columns:1fr minmax(150px,190px);gap:24px;align-items:end}
-.oh-text{display:flex;flex-direction:column;gap:10px}
+.oh-text{display:flex;flex-direction:column;gap:10px}.oh-wide{margin:0 0 14px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#0b0d13}.oh-wide video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
 .oh-vert{margin:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#0b0d13;align-self:stretch}
 .oh-vert video{display:block;width:100%;height:100%;aspect-ratio:9/16;object-fit:cover}
 @media (max-width:600px){.oh.big.has-vert{grid-template-columns:1fr 130px}}
