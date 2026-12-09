@@ -1,7 +1,7 @@
 /* Looping card videos: if one stops playing (the browser paused it, the stream stalled, the tab slept),
    fade it and show a play button over it. A click starts it again. */
 (function () {
-  var vids = document.querySelectorAll('video[autoplay][loop]');
+  var vids = document.querySelectorAll('video[autoplay][loop]:not([data-click])');
   Array.prototype.forEach.call(vids, function (v) {
     var box = v.parentElement;
     box.classList.add('loop-box');
