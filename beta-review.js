@@ -86,6 +86,7 @@ function detailHtml(a){
   if(fl.account_days!=null)bits.push((fl.account_days<30?'<b>':'')+'Discord account '+fl.account_days+' days old'+(fl.account_days<30?'</b>':''));
   if(fl.same_ip&&fl.same_ip.length)bits.push('<b>Same network as #'+fl.same_ip.join(', #')+'</b> (could be family or friends)');
   if(a.status==='accepted')bits.push(a.roleGiven?'Has the Alpha Tester role':'<b>No Alpha Tester role yet</b>');
+  if(a.status==='accepted'&&'account' in a)bits.push(a.account?'Game account '+esc(a.account):'No game account yet');
   h+='<div class="ba-banner '+(a.flagText||(a.status==='accepted'&&!a.roleGiven)?'warn':'good')+'" style="margin:18px 0 0">'+bits.join(' &middot; ')+' &nbsp;<button class="ba-link" type="button" id="rv-refresh">Check again</button></div>';
 
   h+='<div class="rv-ans">';var open=false;
