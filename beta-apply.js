@@ -140,7 +140,7 @@ function formView(){
 
 var STATUS_TEXT={
   pending:['Application received','Thanks! We read every application ourselves. You’ll hear from us on Discord, so keep an eye on your messages and the Timeless XI server.'],
-  accepted:['You’re in!','Welcome to the closed alpha. Check the tester channel on the Timeless XI Discord for what comes next.'],
+  accepted:['You’re in!','Welcome to the closed alpha. Make your game account next, then check the tester channel on the Timeless XI Discord for what comes next.'],
   waitlist:['You’re on the waitlist','Thanks for applying. The alpha is full for now, and we’ll reach out on Discord if a spot opens up.'],
   declined:['Thanks for applying','We can’t bring you in this round. We’d love to see you when the doors open to everyone.']
 };
@@ -151,6 +151,9 @@ function statusView(){
     h+='<dl class="ba-sum">';
     FORM.questions.forEach(function(q){if(!q.id||q.type==='check')return;var v=a.answers[q.id];if(v&&v.join)v=v.join(', ');if(!v)return;h+='<dt>'+esc(q.label)+'</dt><dd>'+esc(v)+'</dd>';});
     h+='</dl><div class="ba-actions"><button class="btn-ghost" id="ba-edit" type="button">Edit my answers</button><a class="btn-ghost" href="/discord/">Open the Discord</a></div>';
+  }else if(a.status==='accepted'){
+    h+=ME.account?'<p class="ba-muted">Your game account: <strong>'+esc(ME.account)+'</strong></p><div class="ba-actions"><a class="btn" href="account.html">My Account</a><a class="btn-ghost" href="/discord/">Open the Discord</a></div>'
+      :'<div class="ba-actions"><a class="btn" href="account.html#tester">Create your game account</a><a class="btn-ghost" href="/discord/">Open the Discord</a></div>';
   }else{
     h+='<div class="ba-actions"><a class="btn" href="/discord/">Open the Discord</a></div>';
   }
