@@ -39,7 +39,7 @@ function signedOut(open){
   if(open){
     show('<div class="ba-card ba-center"><h2>Sign in to apply</h2><p class="ba-muted">We use Discord so we know who you are and can reach you. We only see your Discord name and picture.</p>'+discordBtn('Sign in with Discord')+'<p class="ba-muted" style="font-size:13.5px;margin-top:16px">The form takes about five minutes.</p></div>');
   }else{
-    show('<div class="ba-card ba-center"><h2>Applications open soon</h2><p class="ba-muted">The next round of alpha sign-ups is announced on the Discord first.</p><a class="btn" href="https://discord.gg/NUnJErbmh">Join the Discord</a><p style="margin-top:22px;font-size:13.5px"><a class="ba-muted" href="'+loginUrl()+'">Already applied? Sign in to check</a></p></div>');
+    show('<div class="ba-card ba-center"><h2>Applications open soon</h2><p class="ba-muted">The next round of alpha sign-ups is announced on the Discord first.</p><a class="btn" href="/discord/">Join the Discord</a><p style="margin-top:22px;font-size:13.5px"><a class="ba-muted" href="'+loginUrl()+'">Already applied? Sign in to check</a></p></div>');
   }
 }
 
@@ -150,16 +150,16 @@ function statusView(){
   if(a.status==='pending'){
     h+='<dl class="ba-sum">';
     FORM.questions.forEach(function(q){if(!q.id||q.type==='check')return;var v=a.answers[q.id];if(v&&v.join)v=v.join(', ');if(!v)return;h+='<dt>'+esc(q.label)+'</dt><dd>'+esc(v)+'</dd>';});
-    h+='</dl><div class="ba-actions"><button class="btn-ghost" id="ba-edit" type="button">Edit my answers</button><a class="btn-ghost" href="https://discord.gg/NUnJErbmh">Open the Discord</a></div>';
+    h+='</dl><div class="ba-actions"><button class="btn-ghost" id="ba-edit" type="button">Edit my answers</button><a class="btn-ghost" href="/discord/">Open the Discord</a></div>';
   }else{
-    h+='<div class="ba-actions"><a class="btn" href="https://discord.gg/NUnJErbmh">Open the Discord</a></div>';
+    h+='<div class="ba-actions"><a class="btn" href="/discord/">Open the Discord</a></div>';
   }
   show(h+'</div>');
   var e=document.getElementById('ba-edit');if(e)e.onclick=function(){EDIT=true;render();window.scrollTo({top:0});};
 }
 
 function closedSignedIn(){
-  show('<div class="ba-card ba-center">'+who(ME.user)+'<h2 style="margin-top:14px">Applications open soon</h2><p class="ba-muted">You’re signed in. When the next round opens, it’s announced on the Discord and this page turns into the form.</p><a class="btn" href="https://discord.gg/NUnJErbmh">Join the Discord</a></div>');
+  show('<div class="ba-card ba-center">'+who(ME.user)+'<h2 style="margin-top:14px">Applications open soon</h2><p class="ba-muted">You’re signed in. When the next round opens, it’s announced on the Discord and this page turns into the form.</p><a class="btn" href="/discord/">Join the Discord</a></div>');
 }
 
 function render(){
