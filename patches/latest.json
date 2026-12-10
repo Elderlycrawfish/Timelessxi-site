@@ -1,16 +1,16 @@
 {
- "version": "2026.12.10b",
- "published": "2026-12-10T15:14:12Z",
- "notes": "Onion Greataxe (the Warrior starting axe) shows its name and icon; Records of Eminence menu patched on the newest game version",
+ "version": "2026.12.10c",
+ "published": "2026-12-10T15:19:10Z",
+ "notes": "Onion Greataxe (the Warrior starting axe) shows its name and icon; Records of Eminence pages rebuilt on the newest game version",
  "json": {
-  "url": "https://timelessxi.gg/patches/2026.12.10b/timeless_patches.json",
-  "sha1": "a8977c58782ef1843872c2c2d83f0cde3562f44d",
-  "size": 823940
+  "url": "https://timelessxi.gg/patches/2026.12.10c/timeless_patches.json",
+  "sha1": "1f64189ec3dfd92b4145bda0f795401ea5e03660",
+  "size": 816462
  },
  "bin": {
-  "url": "https://timelessxi.gg/patches/2026.12.10b/timeless_patches.bin",
-  "sha1": "718c733afd432d5f7b925c23b40c3f5a781f2faf",
-  "size": 27837692
+  "url": "https://timelessxi.gg/patches/2026.12.10c/timeless_patches.bin",
+  "sha1": "93b3c2e9137ca1eecde251d8cf27338aa7556fa3",
+  "size": 27989476
  },
  "launcher": {
   "version": "1.15.0",
