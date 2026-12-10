@@ -13,7 +13,7 @@ function call(method,path,body){
 }
 var root=document.getElementById('ba-root');
 var FORM=null,ME=null,EDIT=false;
-var ERRS={cancelled:'Sign-in was cancelled. Try again whenever you’re ready.',expired:'That sign-in took too long. Please try again.',discord:'Discord didn’t answer. Please try again in a minute.'};
+var ERRS={cancelled:'Sign-in was canceled. Try again whenever you’re ready.',expired:'That sign-in took too long. Please try again.',discord:'Discord didn’t answer. Please try again in a minute.'};
 
 // sign-in result in the address (#bt=token or #berr=reason)
 var banner='';
