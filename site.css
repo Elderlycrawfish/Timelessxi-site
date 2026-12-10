@@ -875,3 +875,4 @@ background:radial-gradient(ellipse 48% 30% at 50% 26%,rgba(40,52,74,.32),rgba(40
 .oh-text{min-width:0}.oh-dots{flex-wrap:wrap}@media (max-width:520px){.oh.big.has-vert{grid-template-columns:minmax(0,1fr) 120px;gap:18px;padding:26px}.oh-dots i{width:24px;height:24px}}
 .oh.big.has-thumb{justify-content:flex-start}.oh-thumb{position:relative;display:block;margin:0 0 18px;border:1px solid var(--line);border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:#0b0d13}.oh-thumb img{display:block;width:100%;height:100%;object-fit:cover;transition:filter .3s ease}.oh-thumb:hover img{filter:brightness(1.12)}
 .oh-thumb video{display:block;width:100%;height:100%;object-fit:cover}
+.ac-tester{border-top:1px solid var(--line3);margin-top:22px;padding-top:18px}.ac-tnote{font-size:14.5px;color:#c9d3ea;margin:0 0 14px;line-height:1.55}.ac-tsmall{font-size:13px;color:#9aa6bd;margin:14px 0 0}.ac-discord{display:block;text-align:center;text-decoration:none}

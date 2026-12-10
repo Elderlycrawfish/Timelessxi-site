@@ -1,15 +1,15 @@
 {
- "version": "2026.12.01",
- "published": "2026-12-01T13:38:23Z",
- "notes": "HD hair rework: every hairstyle redone with fine strands, clean light colours and crisp hairlines; ears, ties and earrings keep their own colours (needs build 20)",
+ "version": "2026.12.09b",
+ "published": "2026-12-10T00:22:17Z",
+ "notes": "HD faces update: Mithra finished (eyes, ears, tie bangs, styles 6-8, necks, markings; style 8's hair above the headband filled in) and every race's latest HD hair and hairline fixes (needs build 21)",
  "json": {
-  "url": "https://timelessxi.gg/patches/2026.12.01/timeless_patches.json",
-  "sha1": "f7da2e989c1fac5eb134d5316296ce59b22e879c",
-  "size": 817113
+  "url": "https://timelessxi.gg/patches/2026.12.09b/timeless_patches.json",
+  "sha1": "765dc29d6591a2a399b959ebf1e1d5976c14dd49",
+  "size": 817114
  },
  "bin": {
-  "url": "https://timelessxi.gg/patches/2026.12.01/timeless_patches.bin",
-  "sha1": "29f8252580401ec018ee826b1a3844d261562c42",
+  "url": "https://timelessxi.gg/patches/2026.12.09b/timeless_patches.bin",
+  "sha1": "e5d92f8d26bd3976d0b896609268d6a087f175ca",
   "size": 27829130
  },
  "launcher": {
@@ -19,16 +19,16 @@
   "size": 19070162
  },
  "hd": {
-  "version": "hd-2026.12.01",
+  "version": "hd-2026.12.09",
   "json": {
-   "url": "https://timelessxi.gg/patches/hd/hd-2026.12.01/timeless_patches.json",
-   "sha1": "cbdda30efb54a41e739c153494f76eb4868a3f4d",
+   "url": "https://timelessxi.gg/patches/hd/hd-2026.12.09/timeless_patches.json",
+   "sha1": "7a67ed895c51844493effff84e3bfbdcd4149fa2",
    "size": 44584
   },
   "bin": {
-   "url": "https://timelessxi.gg/patches/hd/hd-2026.12.01/timeless_hd.bin.gz",
-   "sha1": "33de185bc1121d27667de48273837dd85f9861f5",
-   "size": 40943188
+   "url": "https://timelessxi.gg/patches/hd/hd-2026.12.09/timeless_hd.bin.gz",
+   "sha1": "f258c805b929f12e34d8bc3864905fd1efff6a44",
+   "size": 43610692
   }
  },
  "setup": {

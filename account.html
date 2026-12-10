@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap">
-<link rel="stylesheet" href="site.css?v=1344319f8c">
+<link rel="stylesheet" href="site.css?v=fdeada57a0">
 
 </head>
 <body>
@@ -50,6 +50,21 @@
 <button class="btn ac-submit" type="submit">Create Account</button>
 <p class="ac-msg" id="r-msg" role="alert"></p>
 </form>
+<div id="ac-tester" class="ac-tester" hidden>
+<p class="ac-h">Closed alpha testers</p>
+<div id="t-out"><p class="ac-tnote">Accepted for the closed alpha? Sign in with the Discord account you applied with to make your game account.</p>
+<a class="btn-ghost ac-submit ac-discord" id="t-signin" href="#">Sign in with Discord</a></div>
+<div id="t-in" hidden><p class="ac-tnote" id="t-msg"></p>
+<form id="f-tester" hidden autocomplete="off">
+<label class="fld"><span>Username</span><input id="t-user" autocomplete="username" maxlength="16" required><small>3 to 16 letters or numbers. This is also your game login.</small></label>
+<label class="fld"><span>Password</span><input id="t-pass" type="password" autocomplete="new-password" maxlength="32" required><small>6 to 32 characters.</small></label>
+<label class="fld"><span>Confirm password</span><input id="t-pass2" type="password" autocomplete="new-password" maxlength="32" required></label>
+<label class="ac-check"><input id="t-rules" type="checkbox" required> I’ve read and agree to the <a href="rules.html">server rules</a></label>
+<button class="btn ac-submit" type="submit">Create my tester account</button>
+<p class="ac-msg" id="t-err" role="alert"></p>
+</form>
+<p class="ac-tsmall"><span id="t-who"></span> &middot; <a href="#" id="t-signout">Not you? Sign out of Discord</a></p></div>
+</div>
 </div>
 <div class="ac-card ac-side">
 <h3 class="h3">One account, every system</h3>
@@ -127,7 +142,8 @@ var API="https://api.timelessxi.gg";
   function tab(reg){reg=reg&&REG_OPEN; $('tab-login').setAttribute('aria-selected',!reg);$('tab-reg').setAttribute('aria-selected',reg);$('f-login').hidden=reg;$('f-reg').hidden=!reg;$('ac-title').textContent=reg?'Create Account':'Log In';}
   $('tab-login').onclick=function(){tab(false);}; $('tab-reg').onclick=function(){tab(true);};
   // The tab shows only while the server allows sign-up (login.lua ACCOUNT_CREATION, from /api/status)
-  function regOpen(on){REG_OPEN=!!on; $('tab-reg').hidden=!REG_OPEN; if(!REG_OPEN) tab(false); else if(location.hash==='#register') tab(true);}
+  function regOpen(on){REG_OPEN=!!on; $('tab-reg').hidden=!REG_OPEN; if(!REG_OPEN) tab(false); else if(location.hash==='#register') tab(true);
+    $('ac-tester').hidden=REG_OPEN; if(!REG_OPEN){ testerState(); if(location.hash==='#tester') $('ac-tester').scrollIntoView({block:'center'}); }}
   $('f-login').onsubmit=function(e){e.preventDefault(); var m=$('l-msg'); m.textContent='Logging in…'; m.className='ac-msg';
     api('/api/login',{method:'POST',body:{username:$('l-user').value.trim(),password:$('l-pass').value,remember:$('l-rem').checked}})
     .then(function(d){setTok(d.token,$('l-rem').checked); $('l-pass').value=''; m.textContent=''; showIn(d);})
@@ -168,7 +184,7 @@ var API="https://api.timelessxi.gg";
   function lsColor(c){c=c||0; var r=(c&15)*17,g=(c>>4&15)*17,b=(c>>8&15)*17; return 'rgb('+r+','+g+','+b+')';}
   function box(title,inner,cls,extra){return '<section class="ax-card'+(cls?' '+cls:'')+'"><header class="ax-ch"><h3>'+title+'</h3>'+(extra||'')+'</header>'+inner+'</section>';}
 
-  var MAXCH=3, creating=false, CREATE_OPEN=false;   // Create Character on the website (off for now: characters are made in game)
+  var MAXCH=3, creating=false, CREATE_OPEN=false;   // Create Character on the website: off (owner 2026-12-09, "in game only"; looks change at the Mog House's Vanity Mirror)
   function showIn(d,pick){ acct('My Account'); chars=d.characters||[]; $('ac-out').hidden=true; $('ac-in').hidden=false;
     document.querySelector('.phero').classList.add('ax-slim');
     $('ac-title').textContent='Welcome back, '+d.account.login; $('ac-lead').textContent='Every victory, every level, every hard-won treasure. Your story so far, Champion of Vana’diel.';
@@ -380,7 +396,21 @@ var API="https://api.timelessxi.gg";
     b.onclick=function(){ if(m.hidden){ m.hidden=false; b.setAttribute('aria-expanded','true'); document.addEventListener('click',out,true); } else close(); };
     m.onkeydown=function(e){ if(e.key==='Escape'){ close(); b.focus(); } };
     $('ax-del').onclick=function(){ close(); confirmDelete(c); };
-    $('ax-edit').onclick=function(){ close(); creator(c); window.scrollTo({top:$('ac-char').getBoundingClientRect().top+window.scrollY-120,behavior:'smooth'}); };
+    // Owner 2026-12-09: looks change in game only, at the Vanity Mirror in the Mog House.
+    $('ax-edit').onclick=function(){ close(); lookInfo(c); };
+  }
+  function lookInfo(c){
+    var o=document.createElement('div'); o.className='ax-modal'; o.setAttribute('role','dialog'); o.setAttribute('aria-modal','true'); o.setAttribute('aria-labelledby','axl-t');
+    o.innerHTML='<div class="ax-dlg"><h3 id="axl-t">Change '+esc(c.name)+'’s look</h3>'
+      +'<p>Looks change in game. Head to your Mog House and talk to the <b>Vanity Mirror</b> on the wall: choose a new style and size, then make the colors your own: hair, eyes, markings, lips and skin.</p>'
+      +'<p class="muted">Your race stays as it is. Everyone in the game sees your new look.</p>'
+      +'<div class="ax-dlga"><button type="button" class="btn" id="axl-ok">Got it</button></div></div>';
+    document.body.appendChild(o);
+    var done=function(){ o.remove(); document.removeEventListener('keydown',key); };
+    var key=function(e){ if(e.key==='Escape') done(); };
+    document.addEventListener('keydown',key);
+    o.onclick=function(e){ if(e.target===o) done(); };
+    $('axl-ok').onclick=done; $('axl-ok').focus();
   }
   function confirmDelete(c){
     var o=document.createElement('div'); o.className='ax-modal'; o.setAttribute('role','dialog'); o.setAttribute('aria-modal','true'); o.setAttribute('aria-labelledby','axd-t');
@@ -423,7 +453,7 @@ var API="https://api.timelessxi.gg";
         +'<div class="ax-tags"><span class="ax-pill">'+job+'</span><span class="ax-rg">'+esc(c.race)+' · '+esc(c.gender)+'</span>'+(c.gm?'<span class="ax-chip">GM</span>':'')
         +'<span class="ax-status'+(c.online?' on':'')+'"><i class="ax-dot'+(c.online?' on':'')+'"></i>'+(c.online?'Online':'Offline')+'</span></div></div>'
         +'<div class="ax-optwrap"><button type="button" class="btn-ghost sm ax-optbtn" id="ax-optbtn" aria-haspopup="menu" aria-expanded="false">Options <span aria-hidden="true">&#9662;</span></button>'
-        +'<div class="ax-menu" id="ax-menu" role="menu" hidden><button type="button" role="menuitem" class="ax-mi" id="ax-edit">Edit Character</button><button type="button" role="menuitem" class="ax-mi danger" id="ax-del">Delete Character</button></div></div></div>'
+        +'<div class="ax-menu" id="ax-menu" role="menu" hidden><button type="button" role="menuitem" class="ax-mi" id="ax-edit">Change Look</button><button type="button" role="menuitem" class="ax-mi danger" id="ax-del">Delete Character</button></div></div></div>'
         +'<div class="ax-natrow"><span class="ax-crest" title="'+esc(nat.name||'')+', Rank '+(nat.rank||1)+'">'+crest(nat.id,34)+'<b>'+(nat.rank||1)+'</b></span>'
         +'<span class="ax-nat">'+esc(nat.name||'')+'<small>Rank '+(nat.rank||1)+'</small></span>'
         +'<span class="ax-gil">'+ui('gil',26)+'<b>'+num(c.gil)+'</b><small>gil</small></span></div>'
@@ -566,6 +596,37 @@ var API="https://api.timelessxi.gg";
           fillIcons($('pc-out')); $('pc-out').querySelectorAll('[data-s]').forEach(function(b){b.onclick=function(){price(id,+b.dataset.s,true);};}); })
         .catch(function(e){$('pc-out').innerHTML='<p class="muted">'+esc(e.message)+'</p>';}); }
     }).catch(function(e){ if(e.status===401){setTok(null);showOut();} v.innerHTML='<p class="muted">'+esc(e.message)+'</p>'; cache['a'+c.id]=null; });}
+  // ---------- closed alpha testers: an accepted application makes its own game account (Discord sign-in)
+  function btok(){try{return localStorage.getItem('txBeta');}catch(e){return null;}}
+  function setBtok(t){try{if(t)localStorage.setItem('txBeta',t);else localStorage.removeItem('txBeta');}catch(e){}}
+  (function(){var m=location.hash.match(/bt=([0-9a-f]{64})/); if(m){setBtok(m[1]); history.replaceState(null,'',location.pathname+'#tester');}})();
+  $('t-signin').href=API+'/api/beta/login?next=account';
+  $('t-signout').onclick=function(e){e.preventDefault(); var t=btok(); setBtok(null);
+    if(t) fetch(API+'/api/beta/logout',{method:'POST',headers:{'Authorization':'Bearer '+t}}).catch(function(){});
+    $('t-in').hidden=true; $('t-out').hidden=false;};
+  var TMSG={pending:'Your application is still being reviewed. Once it’s accepted, you can make your game account here.',
+    waitlist:'You’re on the waitlist for this round. If a spot opens and you’re accepted, you can make your game account here.',
+    declined:'Your application wasn’t accepted this round, so this Discord account can’t make a game account yet.',
+    none:'We couldn’t find an alpha application for this Discord account. <a href="apply.html">Apply for the alpha</a>.'};
+  function testerState(){
+    var t=btok(); if(!t){$('t-in').hidden=true; $('t-out').hidden=false; return;}
+    api('/api/tester',{method:'POST',body:{betaToken:t}}).then(function(d){
+      $('t-out').hidden=true; $('t-in').hidden=false; $('t-who').textContent='Signed in with Discord as '+d.name;
+      var f=$('f-tester'), m=$('t-msg');
+      if(d.status==='accepted'&&!d.account){m.innerHTML='You’re in the closed alpha. Choose the username and password you’ll use for the game and this website.'; f.hidden=false;}
+      else if(d.account){m.innerHTML='Your tester account is <strong>'+esc(d.account)+'</strong>. Log in with it above, and in the game.'; f.hidden=true;}
+      else {m.innerHTML=TMSG[d.status]||TMSG.none; f.hidden=true;}
+    }).catch(function(e){ if(e.status===401){setBtok(null); $('t-in').hidden=true; $('t-out').hidden=false;} });
+  }
+  $('f-tester').onsubmit=function(e){e.preventDefault(); var m=$('t-err'); m.className='ac-msg err';
+    var u=$('t-user').value.trim(), p=$('t-pass').value;
+    if(!/^[A-Za-z0-9]{3,16}$/.test(u)){m.textContent='Usernames are 3 to 16 letters or numbers.';return;}
+    if(p.length<6||p.length>32){m.textContent='Passwords are 6 to 32 characters.';return;}
+    if(p!==$('t-pass2').value){m.textContent='The passwords don\'t match.';return;}
+    m.className='ac-msg'; m.textContent='Creating your account…';
+    api('/api/tester/register',{method:'POST',body:{betaToken:btok(),username:u,password:p,remember:true}})
+    .then(function(d){setTok(d.token,true); $('t-pass').value=$('t-pass2').value=''; m.textContent=''; showIn(d);})
+    .catch(function(err){m.textContent=err.status?err.message:'Can\'t reach the account server right now.'; m.className='ac-msg err'; if(err.status===401) testerState();});};
   // ---------- start
   var hv=(location.hash.match(/&(items|ah|skills)/)||[])[1]; if(hv) view=hv;
   if(tok()) api('/api/me').then(showIn).catch(function(e){ if(e.status){setTok(null); showOut();} else { $('ac-down').hidden=false; showOut(); } });
