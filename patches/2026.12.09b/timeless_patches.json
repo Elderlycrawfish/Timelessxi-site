@@ -1,8 +1,8 @@
 {
  "format": 1,
- "version": "2026.12.09",
+ "version": "2026.12.09b",
  "blobSize": 27829130,
- "blobSha1": "d820b672f7b840af39413c86ab386dd90f1dee90",
+ "blobSha1": "e5d92f8d26bd3976d0b896609268d6a087f175ca",
  "groups": [
   "Linkshell icon",
   "Records of Eminence",
@@ -27955,7 +27955,7 @@
    "kind": "new",
    "group": "Custom faces",
    "length": 1065616,
-   "newSha1": "19c5bed8ab9224e85cfd866ecb9dc5f89fc1c753",
+   "newSha1": "c4df5ad5759a818f6a1b33aef2678ac66bc0321b",
    "data": 9714346
   },
   {
@@ -28083,7 +28083,7 @@
    "kind": "new",
    "group": "Custom faces",
    "length": 1065616,
-   "newSha1": "25aa32ab9ac8635cce70d202bbec963d97c468f4",
+   "newSha1": "240e84c4f95001588aafdff99c60bcc0ac30b535",
    "data": 25697898
   },
   {
@@ -28091,7 +28091,7 @@
    "kind": "new",
    "group": "Custom faces",
    "length": 1065616,
-   "newSha1": "b8c07034d9209f90cadff28b7c938e1269eccb85",
+   "newSha1": "4599da292455eac4822b6c1ae61f8b1edcc2c85f",
    "data": 26763514
   },
   {

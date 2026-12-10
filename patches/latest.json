@@ -1,15 +1,15 @@
 {
- "version": "2026.12.09",
- "published": "2026-12-09T23:08:18Z",
- "notes": "HD faces update: Mithra finished (eyes, ears, tie bangs, styles 6-8, necks, markings) and every race's latest HD hair and hairline fixes (needs build 21)",
+ "version": "2026.12.09b",
+ "published": "2026-12-10T00:22:17Z",
+ "notes": "HD faces update: Mithra finished (eyes, ears, tie bangs, styles 6-8, necks, markings; style 8's hair above the headband filled in) and every race's latest HD hair and hairline fixes (needs build 21)",
  "json": {
-  "url": "https://timelessxi.gg/patches/2026.12.09/timeless_patches.json",
-  "sha1": "32048878ebac6dc57989aa492e12d7f10ec43dea",
-  "size": 817113
+  "url": "https://timelessxi.gg/patches/2026.12.09b/timeless_patches.json",
+  "sha1": "765dc29d6591a2a399b959ebf1e1d5976c14dd49",
+  "size": 817114
  },
  "bin": {
-  "url": "https://timelessxi.gg/patches/2026.12.09/timeless_patches.bin",
-  "sha1": "d820b672f7b840af39413c86ab386dd90f1dee90",
+  "url": "https://timelessxi.gg/patches/2026.12.09b/timeless_patches.bin",
+  "sha1": "e5d92f8d26bd3976d0b896609268d6a087f175ca",
   "size": 27829130
  },
  "launcher": {
