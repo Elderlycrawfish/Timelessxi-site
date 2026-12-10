@@ -1,16 +1,16 @@
 {
- "version": "2026.12.09b",
- "published": "2026-12-10T00:22:17Z",
- "notes": "HD faces update: Mithra finished (eyes, ears, tie bangs, styles 6-8, necks, markings; style 8's hair above the headband filled in) and every race's latest HD hair and hairline fixes (needs build 21)",
+ "version": "2026.12.10c",
+ "published": "2026-12-10T15:19:10Z",
+ "notes": "Onion Greataxe (the Warrior starting axe) shows its name and icon; Records of Eminence pages rebuilt on the newest game version",
  "json": {
-  "url": "https://timelessxi.gg/patches/2026.12.09b/timeless_patches.json",
-  "sha1": "765dc29d6591a2a399b959ebf1e1d5976c14dd49",
-  "size": 817114
+  "url": "https://timelessxi.gg/patches/2026.12.10c/timeless_patches.json",
+  "sha1": "1f64189ec3dfd92b4145bda0f795401ea5e03660",
+  "size": 816462
  },
  "bin": {
-  "url": "https://timelessxi.gg/patches/2026.12.09b/timeless_patches.bin",
-  "sha1": "e5d92f8d26bd3976d0b896609268d6a087f175ca",
-  "size": 27829130
+  "url": "https://timelessxi.gg/patches/2026.12.10c/timeless_patches.bin",
+  "sha1": "93b3c2e9137ca1eecde251d8cf27338aa7556fa3",
+  "size": 27989476
  },
  "launcher": {
   "version": "1.15.0",
