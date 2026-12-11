@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap">
-<link rel="stylesheet" href="site.css?v=fdeada57a0">
+<link rel="stylesheet" href="site.css?v=ee56c53c38">
 
 </head>
 <body>
@@ -79,7 +79,19 @@
 </div>
 <div id="ac-down" class="callout" hidden><span class="tx-pulse" aria-hidden="true"></span><div><strong style="color:var(--text)">Can’t reach the server right now</strong> <span class="muted">Logging in needs the game server. Try again in a few minutes, or check the <a href="/discord/">Discord</a> for news.</span></div></div>
 <div id="ac-in" hidden>
-<div class="ax-topbar"><div class="ax-picks" id="ac-chars" role="tablist" aria-label="Characters"></div><button type="button" class="btn-ghost sm" id="ac-logout">Log Out</button></div>
+<div class="ax-topbar"><div class="ax-picks" id="ac-chars" role="tablist" aria-label="Characters"></div><span class="ax-acts"><button type="button" class="btn-ghost sm" id="ac-pwbtn" aria-expanded="false" aria-controls="ac-pw">Change Password</button><button type="button" class="btn-ghost sm" id="ac-logout">Log Out</button></span></div>
+<div class="ac-card ac-pw" id="ac-pw" hidden>
+<form id="f-pw" autocomplete="on">
+<p class="ac-pwh">Change Password</p>
+<p class="ac-tnote">This is your password for the game and this website.</p>
+<input id="pw-user" name="username" autocomplete="username" readonly tabindex="-1" aria-hidden="true" class="ac-vh">
+<label class="fld"><span>Current password</span><input id="pw-cur" name="current-password" type="password" autocomplete="current-password" maxlength="32" required></label>
+<label class="fld"><span>New password</span><input id="pw-new" name="new-password" type="password" autocomplete="new-password" maxlength="32" required><small>6 to 32 characters. If your browser offers to save it, say yes so it fills in the new one.</small></label>
+<label class="fld"><span>Confirm new password</span><input id="pw-new2" type="password" autocomplete="new-password" maxlength="32" required></label>
+<div class="ac-pwbtns"><button class="btn" type="submit">Change Password</button><button type="button" class="btn-ghost" id="pw-cancel">Cancel</button></div>
+<p class="ac-msg" id="pw-msg" role="alert"></p>
+</form>
+</div>
 <div id="ac-none" class="callout" hidden><div><strong style="color:var(--text)">No characters yet</strong> <span class="muted">Create one in game and it appears here. See <a href="getting-started.html">First Steps</a>.</span></div></div>
 <div id="ac-char"></div>
 </div>
@@ -158,7 +170,23 @@ var API="https://api.timelessxi.gg";
       return api('/api/login',{method:'POST',body:{username:u,password:p,remember:true}});})
     .then(function(d){setTok(d.token,true); $('r-pass').value=$('r-pass2').value=''; m.textContent=''; showIn(d);})
     .catch(function(err){m.textContent=err.status?err.message:'Can\'t reach the account server right now.'; m.className='ac-msg err';});};
-  $('ac-logout').onclick=function(){ creating=false;api('/api/logout',{method:'POST'}).catch(function(){}); setTok(null); chars=[]; showOut(); scrollTo(0,0);};
+  // ---------- change password (the game's and the site's: one account)
+  function pwPanel(open){ $('ac-pw').hidden=!open; $('ac-pwbtn').setAttribute('aria-expanded',open?'true':'false');
+    if(open){ $('pw-msg').textContent=''; $('pw-cur').focus(); } else { var u=$('pw-user').value; $('f-pw').reset(); $('pw-user').value=u; } }
+  $('ac-pwbtn').onclick=function(){ pwPanel($('ac-pw').hidden); };
+  $('pw-cancel').onclick=function(){ pwPanel(false); };
+  $('f-pw').onsubmit=function(e){e.preventDefault(); var m=$('pw-msg'); m.className='ac-msg err';
+    var c=$('pw-cur').value, n=$('pw-new').value;
+    if(n.length<6||n.length>32){m.textContent='Passwords are 6 to 32 characters.';return;}
+    if(n!==$('pw-new2').value){m.textContent='The new passwords don\'t match.';return;}
+    if(n===c){m.textContent='Pick a password different from your current one.';return;}
+    m.className='ac-msg'; m.textContent='Changing your password…';
+    api('/api/account/password',{method:'POST',body:{current:c,new:n}})
+    .then(function(){ var u=$('pw-user').value; $('f-pw').reset(); $('pw-user').value=u;
+      m.className='ac-msg ok'; m.textContent='Password changed. Use the new one in the game too. Any other devices you were logged in on are logged out.'; })
+    .catch(function(err){ if(err.status===401){ setTok(null); chars=[]; showOut(); return; }
+      m.textContent=err.status?err.message:'Can\'t reach the account server right now.'; m.className='ac-msg err'; });};
+  $('ac-logout').onclick=function(){ creating=false; pwPanel(false);api('/api/logout',{method:'POST'}).catch(function(){}); setTok(null); chars=[]; showOut(); scrollTo(0,0);};
   // ---------- logged in
   var chars=[], cur=0, view='overview', cache={};
   var JOBN={WAR:'Warrior',MNK:'Monk',WHM:'White Mage',BLM:'Black Mage',RDM:'Red Mage',THF:'Thief',PLD:'Paladin',DRK:'Dark Knight',BST:'Beastmaster',BRD:'Bard',RNG:'Ranger',SAM:'Samurai',NIN:'Ninja',DRG:'Dragoon',SMN:'Summoner',BLU:'Blue Mage',COR:'Corsair',PUP:'Puppetmaster',DNC:'Dancer',SCH:'Scholar',GEO:'Geomancer',RUN:'Rune Fencer'};
@@ -185,7 +213,7 @@ var API="https://api.timelessxi.gg";
   function box(title,inner,cls,extra){return '<section class="ax-card'+(cls?' '+cls:'')+'"><header class="ax-ch"><h3>'+title+'</h3>'+(extra||'')+'</header>'+inner+'</section>';}
 
   var MAXCH=3, creating=false, CREATE_OPEN=false;   // Create Character on the website: off (owner 2026-12-09, "in game only"; looks change at the Mog House's Vanity Mirror)
-  function showIn(d,pick){ acct('My Account'); chars=d.characters||[]; $('ac-out').hidden=true; $('ac-in').hidden=false;
+  function showIn(d,pick){ acct('My Account'); chars=d.characters||[]; $('pw-user').value=d.account.login; $('ac-out').hidden=true; $('ac-in').hidden=false;
     document.querySelector('.phero').classList.add('ax-slim');
     $('ac-title').textContent='Welcome back, '+d.account.login; $('ac-lead').textContent='Every victory, every level, every hard-won treasure. Your story so far, Champion of Vana’diel.';
     $('ac-none').hidden=!!chars.length||CREATE_OPEN;
