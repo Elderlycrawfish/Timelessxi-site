@@ -1,16 +1,16 @@
 {
- "version": "2026.12.10c",
- "published": "2026-12-10T15:19:10Z",
- "notes": "Onion Greataxe (the Warrior starting axe) shows its name and icon; Records of Eminence pages rebuilt on the newest game version",
+ "version": "2026.12.10d",
+ "published": "2026-12-11T04:45:40Z",
+ "notes": "Era zone names: monsters in 35 zones show the 75-era layout's names (Blade Bat, not Troika Bats, in Inner Horutoto Ruins).",
  "json": {
-  "url": "https://timelessxi.gg/patches/2026.12.10c/timeless_patches.json",
-  "sha1": "1f64189ec3dfd92b4145bda0f795401ea5e03660",
-  "size": 816462
+  "url": "https://timelessxi.gg/patches/2026.12.10d/timeless_patches.json",
+  "sha1": "8dff2d29df054c7c90052996bec60e15d91f9a6e",
+  "size": 1038774
  },
  "bin": {
-  "url": "https://timelessxi.gg/patches/2026.12.10c/timeless_patches.bin",
-  "sha1": "93b3c2e9137ca1eecde251d8cf27338aa7556fa3",
-  "size": 27989476
+  "url": "https://timelessxi.gg/patches/2026.12.10d/timeless_patches.bin",
+  "sha1": "dc10d491bc53f60aca80eeab0e4916ee56ef30aa",
+  "size": 28018906
  },
  "launcher": {
   "version": "1.15.0",
