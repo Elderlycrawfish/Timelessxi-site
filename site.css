@@ -351,7 +351,12 @@ background:radial-gradient(ellipse 48% 30% at 50% 26%,rgba(40,52,74,.32),rgba(40
 .ac-check{display:flex;gap:8px;align-items:center;font-size:14px;color:#c9d3ea;margin:2px 0 16px}
 .ac-check input{accent-color:var(--accent);width:16px;height:16px}
 .ac-submit{width:100%;border:0;cursor:pointer;font-family:var(--sans)}
-.ac-msg{min-height:20px;margin:12px 0 0;font-size:14px;color:#c9d3ea}.ac-msg.err{color:#f0a08c}
+.ac-msg{min-height:20px;margin:12px 0 0;font-size:14px;color:#c9d3ea}.ac-msg.err{color:#f0a08c}.ac-msg.ok{color:#8fd3a6}
+.ax-acts{display:flex;gap:8px;flex-wrap:wrap}
+.ac-pw{max-width:460px}
+.ac-pwh{font:500 17px var(--sans);color:#fff;margin:0 0 4px}
+.ac-pwbtns{display:flex;gap:10px;flex-wrap:wrap}
+.ac-vh{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);border:0}
 .ac-side .abl{margin:10px 0 16px}
 #ac-down{margin-bottom:22px;flex-direction:row;align-items:center;gap:14px}
 .ac-bar{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:18px;flex-wrap:wrap}
