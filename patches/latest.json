@@ -19,15 +19,15 @@
   "size": 19070162
  },
  "hd": {
-  "version": "hd-2026.12.09",
+  "version": "hd-2026.12.10",
   "json": {
-   "url": "https://timelessxi.gg/patches/hd/hd-2026.12.09/timeless_patches.json",
-   "sha1": "7a67ed895c51844493effff84e3bfbdcd4149fa2",
+   "url": "https://timelessxi.gg/patches/hd/hd-2026.12.10/timeless_patches.json",
+   "sha1": "a0bf072df75db9c8dd07570fcde6338844ca8cb5",
    "size": 44584
   },
   "bin": {
-   "url": "https://timelessxi.gg/patches/hd/hd-2026.12.09/timeless_hd.bin.gz",
-   "sha1": "f258c805b929f12e34d8bc3864905fd1efff6a44",
+   "url": "https://timelessxi.gg/patches/hd/hd-2026.12.10/timeless_hd.bin.gz",
+   "sha1": "db9f822cc8e9d3b55f7f0f2ed86fe206d1e43f69",
    "size": 43610692
   }
  },
