@@ -1,16 +1,16 @@
 {
- "version": "2026.12.10d",
- "published": "2026-12-11T04:45:40Z",
- "notes": "Era zone names: monsters in 35 zones show the 75-era layout's names (Blade Bat, not Troika Bats, in Inner Horutoto Ruins).",
+ "version": "2026.12.17",
+ "published": "2026-12-17T16:56:52Z",
+ "notes": "The Forager's Ring: its name, description and icon (item 15764).",
  "json": {
-  "url": "https://timelessxi.gg/patches/2026.12.10d/timeless_patches.json",
-  "sha1": "8dff2d29df054c7c90052996bec60e15d91f9a6e",
-  "size": 1038774
+  "url": "https://timelessxi.gg/patches/2026.12.17/timeless_patches.json",
+  "sha1": "9fbb12b188eb02303fe6d29d453976492cfdcd31",
+  "size": 1041753
  },
  "bin": {
-  "url": "https://timelessxi.gg/patches/2026.12.10d/timeless_patches.bin",
-  "sha1": "dc10d491bc53f60aca80eeab0e4916ee56ef30aa",
-  "size": 28018906
+  "url": "https://timelessxi.gg/patches/2026.12.17/timeless_patches.bin",
+  "sha1": "e2e698767e6d4c03ec1d5a55b93f4f0ba73853bb",
+  "size": 28020989
  },
  "launcher": {
   "version": "1.15.0",
