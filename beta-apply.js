@@ -26,7 +26,7 @@ var banner='';
 
 function loginUrl(){return API+'/api/beta/login?next=apply';}
 function discordBtn(label){
-  return '<a class="btn ba-discord" href="'+loginUrl()+'"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.6 5.3A17 17 0 0 0 15.4 4l-.5 1a15.6 15.6 0 0 0-5.8 0L8.6 4a17 17 0 0 0-4.2 1.3C1.7 9.3 1 13.2 1.3 17a17 17 0 0 0 5.2 2.6l1.1-1.8c-.6-.2-1.2-.5-1.7-.8l.4-.3a12 12 0 0 0 11.4 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.8a17 17 0 0 0 5.2-2.6c.4-4.4-.7-8.3-3.1-11.7zM8.5 14.7c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9.9 1.9 2.1-.8 2.1-1.9 2.1zm7 0c-1 0-1.9-1-1.9-2.1s.8-2.1 1.9-2.1 1.9.9 1.9 2.1-.8 2.1-1.9 2.1z"/></svg>'+esc(label)+'</a>';
+  return '<a class="btn ba-discord" href="'+loginUrl()+'">'+esc(label)+'</a>';
 }
 function who(u){
   return '<div class="ba-who">'+(u.avatar?'<img src="'+esc(u.avatar)+'" alt="">':'<span class="ba-av"></span>')+'<div><b>'+esc(u.name)+'</b><small>@'+esc(u.username)+' &middot; <button class="ba-link" id="ba-out" type="button">Not you?</button></small></div></div>';
@@ -37,7 +37,7 @@ function show(html){root.innerHTML=banner+html;banner='';wireOut();}
 
 function signedOut(open){
   if(open){
-    show('<div class="ba-card ba-center"><h2>Sign in to apply</h2><p class="ba-muted">We use Discord so we know who you are and can reach you. We only see your Discord name and picture.</p>'+discordBtn('Sign in with Discord')+'<p class="ba-muted" style="font-size:13.5px;margin-top:16px">The form takes about five minutes.</p></div>');
+    show('<div class="ba-card ba-center"><h2>Apply or check your status</h2><p class="ba-muted">We use Discord so we know who you are and can reach you. We only see your Discord name and picture.</p>'+discordBtn('Sign in with Discord')+'<p class="ba-muted" style="font-size:13.5px;margin-top:16px">Allow about five minutes. Already applied? Sign in to see your decision.</p></div>');
   }else{
     show('<div class="ba-card ba-center"><h2>Applications open soon</h2><p class="ba-muted">The next round of alpha sign-ups is announced on the Discord first.</p><a class="btn" href="/discord/">Join the Discord</a><p style="margin-top:22px;font-size:13.5px"><a class="ba-muted" href="'+loginUrl()+'">Already applied? Sign in to check</a></p></div>');
   }
@@ -109,10 +109,12 @@ function markErrors(errs){
 }
 
 function formView(){
+  var formIdentity=getTok();
   var a=ME.application?ME.application.answers:{};
+  var count=FORM.questions.filter(function(q){return q.required;}).length;
   var h='<div class="ba-card">'+who(ME.user);
   if(!ME.open&&ME.reviewer)h+='<div class="ba-banner warn" style="margin-top:14px">Applications are closed. You can still fill this in because you’re on the team.</div>';
-  h+='<p class="ba-muted" style="margin:10px 0 0">Answer as yourself. Short is fine. Fields with <span style="color:var(--accent)">*</span> are needed.</p><form id="ba-form" novalidate>';
+  h+='<p class="ba-muted" style="margin:10px 0 0">'+count+' required responses, including confirmations. Short answers are fine. Fields with <span style="color:var(--accent)">*</span> are needed.</p><form id="ba-form" novalidate>';
   FORM.questions.forEach(function(q){h+=q.section?'<h3 class="ba-sec">'+esc(q.section)+'</h3>':field(q,a[q.id]);});
   h+='<div class="ba-actions"><button class="btn" type="submit" id="ba-send">'+(ME.application?'Save changes':'Send application')+'</button>'+(ME.application?'<button class="btn-ghost" type="button" id="ba-cancel">Cancel</button>':'')+'<span id="ba-sending" class="ba-muted"></span></div></form></div>';
   show(h);
@@ -126,13 +128,22 @@ function formView(){
     ev.preventDefault();
     var ans=readForm(),errs=localCheck(ans);
     if(Object.keys(errs).length){markErrors(errs);return;}
-    var btn=document.getElementById('ba-send');btn.disabled=true;
+    if(!getTok()){document.getElementById('ba-sending').innerHTML='Please <a target="_blank" rel="noopener" href="'+loginUrl()+'">sign in again</a>, then return here.';return;}
+    var btn=document.getElementById('ba-send');if(btn.disabled)return;btn.disabled=true;
     document.getElementById('ba-sending').innerHTML='<span class="ba-spin"></span> Sending…';
-    call('POST','apply',{answers:ans}).then(function(r){
+    var verify=getTok()===formIdentity?Promise.resolve(ME):call('GET','me');
+    verify.then(function(check){
+      if(check._status===401)return check;
+      if(!check.user || !ME.user.id || check.user.id!==ME.user.id)return {error:'Please sign in with the Discord account shown on this form before submitting.'};
+      return call('POST','apply',{answers:ans});
+    }).then(function(r){
       btn.disabled=false;document.getElementById('ba-sending').textContent='';
       if(r.ok){ME.application=r.application;EDIT=false;banner='<div class="ba-banner good">'+(r.application.created===r.application.updated?'Application sent. Thank you!':'Changes saved.')+'</div>';render();window.scrollTo({top:0,behavior:'smooth'});}
       else if(r.fields){markErrors(r.fields);}
-      else if(r._status===401){setTok('');start();}
+      else if(r._status===401){
+        setTok('');
+        document.getElementById('ba-sending').innerHTML='Your sign-in expired. Keep this tab open. <a target="_blank" rel="noopener" href="'+loginUrl()+'">Sign in again in another tab</a>, check the same Discord identity, then return here to submit.';
+      }
       else{document.getElementById('ba-sending').innerHTML='<span style="color:#F0A0A0">'+esc(r.error||'That didn’t go through. Please try again.')+'</span>';}
     }).catch(function(){btn.disabled=false;document.getElementById('ba-sending').innerHTML='<span style="color:#F0A0A0">Couldn’t reach Timeless XI. Check your connection and try again.</span>';});
   };
@@ -140,24 +151,28 @@ function formView(){
 
 var STATUS_TEXT={
   pending:['Application received','Thanks! We read every application ourselves. You’ll hear from us on Discord, so keep an eye on your messages and the Timeless XI server.'],
-  accepted:['You’re in!','Welcome to the closed alpha. Make your game account next, then check the tester channel on the Timeless XI Discord for what comes next.'],
+  accepted:['You’re in!','Create your game account to get Windows setup.'],
   waitlist:['You’re on the waitlist','Thanks for applying. The alpha is full for now, and we’ll reach out on Discord if a spot opens up.'],
   declined:['Thanks for applying','We can’t bring you in this round. We’d love to see you when the doors open to everyone.']
 };
 function statusView(){
   var a=ME.application,t=STATUS_TEXT[a.status]||STATUS_TEXT.pending;
-  var h='<div class="ba-card">'+who(ME.user)+'<p style="margin:18px 0 6px"><span class="ba-status st-'+esc(a.status)+'">'+esc(a.status==='pending'?'Received':a.status)+'</span></p><h2>'+esc(t[0])+'</h2><p class="ba-muted">'+esc(t[1])+'</p>';
+  var h='<div class="ba-card">'+who(ME.user);
+  if(a.status==='pending'||a.status==='accepted'){
+    h+='<div class="tx-journey" id="ba-steps"></div>';
+  }else{
+    h+='<h2>'+esc(t[0])+'</h2><p class="ba-muted">'+esc(t[1])+'</p>';
+  }
   if(a.status==='pending'){
     h+='<dl class="ba-sum">';
     FORM.questions.forEach(function(q){if(!q.id||q.type==='check')return;var v=a.answers[q.id];if(v&&v.join)v=v.join(', ');if(!v)return;h+='<dt>'+esc(q.label)+'</dt><dd>'+esc(v)+'</dd>';});
     h+='</dl><div class="ba-actions"><button class="btn-ghost" id="ba-edit" type="button">Edit my answers</button><a class="btn-ghost" href="/discord/">Open the Discord</a></div>';
-  }else if(a.status==='accepted'){
-    h+=ME.account?'<p class="ba-muted">Your game account: <strong>'+esc(ME.account)+'</strong></p><div class="ba-actions"><a class="btn" href="account.html">My Account</a><a class="btn-ghost" href="/discord/">Open the Discord</a></div>'
-      :'<div class="ba-actions"><a class="btn" href="account.html#tester">Create your game account</a><a class="btn-ghost" href="/discord/">Open the Discord</a></div>';
-  }else{
+  }else if(a.status!=='accepted'){
     h+='<div class="ba-actions"><a class="btn" href="/discord/">Open the Discord</a></div>';
   }
   show(h+'</div>');
+  var steps=document.getElementById('ba-steps');
+  if(steps)TimelessSteps.draw(steps,ME,getTok(),false);
   var e=document.getElementById('ba-edit');if(e)e.onclick=function(){EDIT=true;render();window.scrollTo({top:0});};
 }
 
@@ -168,6 +183,10 @@ function closedSignedIn(){
 function render(){
   if(!ME){return;}
   if(ME.application&&!EDIT)return statusView();
+  if(!ME.application && (ME.membership==='missing'||ME.membership==='screening')){
+    show('<div class="ba-card">'+who(ME.user)+'<h2>Join the Timeless XI Discord</h2><div id="ba-member"></div></div>');
+    return TimelessSteps.join(document.getElementById('ba-member'),ME,getTok(),render);
+  }
   if(ME.application||ME.open||ME.reviewer)return formView();
   return closedSignedIn();
 }
